@@ -1,0 +1,1549 @@
+{
+ "en/bw5-1": {
+  "lang": "en",
+  "id": "bw5-1",
+  "name": "Bulbasaur",
+  "set": "Dark Explorers",
+  "number": "1",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 280329,
+    "avg": 1.3,
+    "low": 0.02,
+    "trend": 1.39,
+    "avg1": 1,
+    "avg7": 1.47,
+    "avg30": 1.27,
+    "avg-holo": 15.03,
+    "low-holo": 1,
+    "trend-holo": 13.38,
+    "avg1-holo": 21.54,
+    "avg7-holo": 16.14,
+    "avg30-holo": 11.88
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:26.472Z",
+    "normal": {
+     "productId": 84036,
+     "lowPrice": 3.75,
+     "midPrice": 6.45,
+     "highPrice": 96.94,
+     "marketPrice": 8.59,
+     "directLowPrice": 6.45
+    },
+    "reverse-holofoil": {
+     "productId": 84036,
+     "lowPrice": 23.71,
+     "midPrice": 49,
+     "highPrice": 98.98,
+     "marketPrice": 34.59,
+     "directLowPrice": 50
+    }
+   }
+  }
+ },
+ "en/mfb-1": {
+  "lang": "en",
+  "id": "mfb-1",
+  "name": "Bulbasaur",
+  "set": "My First Battle",
+  "number": "1",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 741976,
+    "avg": 4.61,
+    "low": 1.8,
+    "trend": 4.58,
+    "avg1": 7.97,
+    "avg7": 4.63,
+    "avg30": 4.87,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": null
+  }
+ },
+ "en/sv03.5-001": {
+  "lang": "en",
+  "id": "sv03.5-001",
+  "name": "Bulbasaur",
+  "set": "151",
+  "number": "001",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 733596,
+    "avg": 0.17,
+    "low": 0.02,
+    "trend": 0.16,
+    "avg1": 0.15,
+    "avg7": 0.15,
+    "avg30": 0.2,
+    "avg-holo": 0.36,
+    "low-holo": 0.05,
+    "trend-holo": 0.37,
+    "avg1-holo": 0.4,
+    "avg7-holo": 0.35,
+    "avg30-holo": 0.4
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:33.361Z",
+    "reverse-holofoil": {
+     "productId": 502552,
+     "lowPrice": 0.07,
+     "midPrice": 0.37,
+     "highPrice": 41.93,
+     "marketPrice": 0.33,
+     "directLowPrice": 0.32
+    },
+    "normal": {
+     "productId": 502552,
+     "lowPrice": 0.01,
+     "midPrice": 0.26,
+     "highPrice": 4321,
+     "marketPrice": 0.27,
+     "directLowPrice": 0.25
+    }
+   }
+  }
+ },
+ "en/swsh10.5-001": {
+  "lang": "en",
+  "id": "swsh10.5-001",
+  "name": "Bulbasaur",
+  "set": "Pokémon GO",
+  "number": "001",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 665235,
+    "avg": 0.12,
+    "low": 0.02,
+    "trend": 0.09,
+    "avg1": 0.04,
+    "avg7": 0.1,
+    "avg30": 0.11,
+    "avg-holo": 0.55,
+    "low-holo": 0.02,
+    "trend-holo": 0.53,
+    "avg1-holo": 0.24,
+    "avg7-holo": 0.58,
+    "avg30-holo": 0.63
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:32.624Z",
+    "normal": {
+     "productId": 274433,
+     "lowPrice": 0.02,
+     "midPrice": 0.28,
+     "highPrice": 4321,
+     "marketPrice": 0.26,
+     "directLowPrice": null
+    },
+    "reverse-holofoil": {
+     "productId": 274433,
+     "lowPrice": 0.22,
+     "midPrice": 0.74,
+     "highPrice": 19.99,
+     "marketPrice": 0.71,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/sm3.5-1": {
+  "lang": "en",
+  "id": "sm3.5-1",
+  "name": "Bulbasaur",
+  "set": "Shining Legends",
+  "number": "1",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 302139,
+    "avg": 0.16,
+    "low": 0.02,
+    "trend": 0.23,
+    "avg1": 0.15,
+    "avg7": 0.22,
+    "avg30": 0.17,
+    "avg-holo": 2.73,
+    "low-holo": 0.7,
+    "trend-holo": 1.96,
+    "avg1-holo": 0.9,
+    "avg7-holo": 1.37,
+    "avg30-holo": 2.48
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:29.952Z",
+    "normal": {
+     "productId": 146653,
+     "lowPrice": 0.25,
+     "midPrice": 0.84,
+     "highPrice": 4321,
+     "marketPrice": 0.86,
+     "directLowPrice": 1
+    },
+    "reverse-holofoil": {
+     "productId": 146653,
+     "lowPrice": 1.26,
+     "midPrice": 4.22,
+     "highPrice": 32.78,
+     "marketPrice": 4.19,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/det1-1": {
+  "lang": "en",
+  "id": "det1-1",
+  "name": "Bulbasaur",
+  "set": "Detective Pikachu",
+  "number": "1",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 370766,
+    "avg": 0.88,
+    "low": 0.02,
+    "trend": 1.21,
+    "avg1": 0.49,
+    "avg7": 0.62,
+    "avg30": 1.08,
+    "avg-holo": null,
+    "low-holo": 0.03,
+    "trend-holo": 0.76,
+    "avg1-holo": 1.1,
+    "avg7-holo": 0.37,
+    "avg30-holo": 0.82
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:30.757Z",
+    "holofoil": {
+     "productId": 186001,
+     "lowPrice": 0.39,
+     "midPrice": 1.12,
+     "highPrice": 32.31,
+     "marketPrice": 1.1,
+     "directLowPrice": 1.1
+    }
+   }
+  }
+ },
+ "en/2021swsh-1": {
+  "lang": "en",
+  "id": "2021swsh-1",
+  "name": "Bulbasaur",
+  "set": "McDonald's Collection 2021",
+  "number": "1",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 538778,
+    "avg": 0.62,
+    "low": 0.05,
+    "trend": 0.72,
+    "avg1": 0.5,
+    "avg7": 0.69,
+    "avg30": 0.59,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 7.4,
+    "avg1-holo": 10,
+    "avg7-holo": 9.51,
+    "avg30-holo": 8.89
+   },
+   "tcgplayer": null
+  }
+ },
+ "en/B1a-001": {
+  "lang": "en",
+  "id": "B1a-001",
+  "name": "Bulbasaur",
+  "set": "Crimson Blaze",
+  "number": "001",
+  "pricing": {
+   "cardmarket": null,
+   "tcgplayer": null
+  }
+ },
+ "en/A1-001": {
+  "lang": "en",
+  "id": "A1-001",
+  "name": "Bulbasaur",
+  "set": "Genetic Apex",
+  "number": "001",
+  "pricing": {
+   "cardmarket": null,
+   "tcgplayer": null
+  }
+ },
+ "en/me01-001": {
+  "lang": "en",
+  "id": "me01-001",
+  "name": "Bulbasaur",
+  "set": "Mega Evolution",
+  "number": "001",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 851072,
+    "avg": 0.06,
+    "low": 0.02,
+    "trend": 0.07,
+    "avg1": 0.09,
+    "avg7": 0.07,
+    "avg30": 0.07,
+    "avg-holo": 0.21,
+    "low-holo": 0.02,
+    "trend-holo": 0.16,
+    "avg1-holo": 0.1,
+    "avg7-holo": 0.17,
+    "avg30-holo": 0.21
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:34.636Z",
+    "reverse-holofoil": {
+     "productId": 654340,
+     "lowPrice": 0.03,
+     "midPrice": 0.33,
+     "highPrice": 999,
+     "marketPrice": 0.34,
+     "directLowPrice": 0.3
+    },
+    "normal": {
+     "productId": 654340,
+     "lowPrice": 0.01,
+     "midPrice": 0.24,
+     "highPrice": 999,
+     "marketPrice": 0.23,
+     "directLowPrice": 0.21
+    }
+   }
+  }
+ },
+ "en/pop2-12": {
+  "lang": "en",
+  "id": "pop2-12",
+  "name": "Bulbasaur",
+  "set": "POP Series 2",
+  "number": "12",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-22T22:16:19.157Z",
+    "unit": "EUR",
+    "idProduct": 277443,
+    "avg": 27.94,
+    "low": 8,
+    "trend": 27.25,
+    "avg1": 34,
+    "avg7": 27.87,
+    "avg30": 26.69,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 15,
+    "avg1-holo": 15,
+    "avg7-holo": 10,
+    "avg30-holo": 10
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-22T22:16:22.264Z",
+    "normal": {
+     "productId": 84031,
+     "lowPrice": 28,
+     "midPrice": 49.78,
+     "highPrice": 9999,
+     "marketPrice": 49.15,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/P-A-023": {
+  "lang": "en",
+  "id": "P-A-023",
+  "name": "Bulbasaur",
+  "set": "Promos-A",
+  "number": "023",
+  "pricing": {
+   "cardmarket": null,
+   "tcgplayer": null
+  }
+ },
+ "en/mep-037": {
+  "lang": "en",
+  "id": "mep-037",
+  "name": "Bulbasaur",
+  "set": "MEP Black Star Promos",
+  "number": "037",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 875186,
+    "avg": 23.97,
+    "low": 12.99,
+    "trend": 19.23,
+    "avg1": 29.11,
+    "avg7": 18.7,
+    "avg30": 21.08,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:34.542Z",
+    "holofoil": {
+     "productId": 684461,
+     "lowPrice": 15.99,
+     "midPrice": 20.58,
+     "highPrice": 4321,
+     "marketPrice": 18.39,
+     "directLowPrice": 23.34
+    }
+   }
+  }
+ },
+ "en/ex4-39": {
+  "lang": "en",
+  "id": "ex4-39",
+  "name": "Bulbasaur",
+  "set": "Team Magma vs Team Aqua",
+  "number": "39",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 275816,
+    "avg": 1.85,
+    "low": 0.25,
+    "trend": 2.37,
+    "avg1": 3,
+    "avg7": 1.68,
+    "avg30": 2.15,
+    "avg-holo": 34.64,
+    "low-holo": 1,
+    "trend-holo": 26.54,
+    "avg1-holo": 7.29,
+    "avg7-holo": 27.6,
+    "avg30-holo": 11.14
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:21.712Z",
+    "normal": {
+     "productId": 84028,
+     "lowPrice": 20,
+     "midPrice": 25.86,
+     "highPrice": 144.18,
+     "marketPrice": 23.37,
+     "directLowPrice": 118.08
+    },
+    "reverse-holofoil": {
+     "productId": 84028,
+     "lowPrice": 499.99,
+     "midPrice": 594.99,
+     "highPrice": 595.24,
+     "marketPrice": 323.65,
+     "directLowPrice": 594.99
+    }
+   }
+  }
+ },
+ "en/base1-44": {
+  "lang": "en",
+  "id": "base1-44",
+  "name": "Bulbasaur",
+  "set": "Base Set",
+  "number": "44",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 273739,
+    "avg": 5.82,
+    "low": 0.02,
+    "trend": 2.6,
+    "avg1": 1.64,
+    "avg7": 2.75,
+    "avg30": 4.58,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 15.37,
+    "avg1-holo": 1.8,
+    "avg7-holo": 13.07,
+    "avg30-holo": 12.91
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:19.714Z",
+    "normal": {
+     "productId": 42387,
+     "lowPrice": 0.49,
+     "midPrice": 2.18,
+     "highPrice": 4321,
+     "marketPrice": 4.1,
+     "directLowPrice": 14.99
+    }
+   }
+  }
+ },
+ "en/ex14-45": {
+  "lang": "en",
+  "id": "ex14-45",
+  "name": "Bulbasaur",
+  "set": "Crystal Guardians",
+  "number": "45",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 277126,
+    "avg": 3.31,
+    "low": 0.1,
+    "trend": 0.12,
+    "avg1": 0.91,
+    "avg7": 1.92,
+    "avg30": 3.11,
+    "avg-holo": 63.22,
+    "low-holo": 9.93,
+    "trend-holo": 33.54,
+    "avg1-holo": 28,
+    "avg7-holo": 31.87,
+    "avg30-holo": 44.45
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:23.095Z",
+    "normal": {
+     "productId": 84032,
+     "lowPrice": 3.72,
+     "midPrice": 7.38,
+     "highPrice": 94.76,
+     "marketPrice": 12.06,
+     "directLowPrice": 6.41
+    },
+    "reverse-holofoil": {
+     "productId": 84032,
+     "lowPrice": 158.15,
+     "midPrice": 298.99,
+     "highPrice": 934.58,
+     "marketPrice": 155.58,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/svp-046": {
+  "lang": "en",
+  "id": "svp-046",
+  "name": "Bulbasaur",
+  "set": "SVP Black Star Promos",
+  "number": "046",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 720944,
+    "avg": 1.17,
+    "low": 0.2,
+    "trend": 1.21,
+    "avg1": 1.98,
+    "avg7": 1.04,
+    "avg30": 1.19,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:33.089Z",
+    "holofoil": {
+     "productId": 517271,
+     "lowPrice": 0.38,
+     "midPrice": 2,
+     "highPrice": 4321,
+     "marketPrice": 2.14,
+     "directLowPrice": 2.67
+    }
+   }
+  }
+ },
+ "en/ex14-46": {
+  "lang": "en",
+  "id": "ex14-46",
+  "name": "Bulbasaur",
+  "set": "Crystal Guardians",
+  "number": "46",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 277127,
+    "avg": 1.93,
+    "low": 0.1,
+    "trend": 1.82,
+    "avg1": 0.5,
+    "avg7": 1.86,
+    "avg30": 1.71,
+    "avg-holo": 34.16,
+    "low-holo": 7.88,
+    "trend-holo": 53.03,
+    "avg1-holo": 74.99,
+    "avg7-holo": 36.42,
+    "avg30-holo": 43.88
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:23.095Z",
+    "normal": {
+     "productId": 84033,
+     "lowPrice": 0.5,
+     "midPrice": 3.9,
+     "highPrice": 25.98,
+     "marketPrice": 4.17,
+     "directLowPrice": 2.21
+    },
+    "reverse-holofoil": {
+     "productId": 84033,
+     "lowPrice": 96.99,
+     "midPrice": 142.48,
+     "highPrice": 499.58,
+     "marketPrice": 68.11,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/ex6-54": {
+  "lang": "en",
+  "id": "ex6-54",
+  "name": "Bulbasaur",
+  "set": "FireRed & LeafGreen",
+  "number": "54",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 276230,
+    "avg": 9.11,
+    "low": 0.6,
+    "trend": 5.24,
+    "avg1": 4.1,
+    "avg7": 4.15,
+    "avg30": 8.5,
+    "avg-holo": 99.15,
+    "low-holo": 25,
+    "trend-holo": 101.8,
+    "avg1-holo": 22.98,
+    "avg7-holo": 98.33,
+    "avg30-holo": 69.3
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:21.972Z",
+    "normal": {
+     "productId": 84029,
+     "lowPrice": 8.5,
+     "midPrice": 14.84,
+     "highPrice": 4321,
+     "marketPrice": 14.55,
+     "directLowPrice": 11.35
+    },
+    "reverse-holofoil": {
+     "productId": 84029,
+     "lowPrice": 389.99,
+     "midPrice": 474.99,
+     "highPrice": 824.64,
+     "marketPrice": 138.32,
+     "directLowPrice": 399.98
+    }
+   }
+  }
+ },
+ "en/ex6-55": {
+  "lang": "en",
+  "id": "ex6-55",
+  "name": "Bulbasaur",
+  "set": "FireRed & LeafGreen",
+  "number": "55",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.425Z",
+    "unit": "EUR",
+    "idProduct": 276231,
+    "avg": 1.66,
+    "low": 0.02,
+    "trend": 1.63,
+    "avg1": 2.34,
+    "avg7": 1.89,
+    "avg30": 1.76,
+    "avg-holo": 116.63,
+    "low-holo": 7.24,
+    "trend-holo": 89.32,
+    "avg1-holo": 250,
+    "avg7-holo": 88.48,
+    "avg30-holo": 50.16
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:21.972Z",
+    "normal": {
+     "productId": 84030,
+     "lowPrice": 1.92,
+     "midPrice": 5,
+     "highPrice": 4321,
+     "marketPrice": 5.05,
+     "directLowPrice": 7.97
+    },
+    "reverse-holofoil": {
+     "productId": 84030,
+     "lowPrice": 91.6,
+     "midPrice": 494.99,
+     "highPrice": 859.68,
+     "marketPrice": 139.99,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/base4-67": {
+  "lang": "en",
+  "id": "base4-67",
+  "name": "Bulbasaur",
+  "set": "Base Set 2",
+  "number": "67",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 273990,
+    "avg": 2.17,
+    "low": 0.3,
+    "trend": 2.18,
+    "avg1": 1.52,
+    "avg7": 1.9,
+    "avg30": 2.02,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 8.95,
+    "avg1-holo": 8.95,
+    "avg7-holo": 8.95,
+    "avg30-holo": 8.95
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:19.968Z",
+    "normal": {
+     "productId": 42486,
+     "lowPrice": 0.79,
+     "midPrice": 2.09,
+     "highPrice": 99.04,
+     "marketPrice": 4.42,
+     "directLowPrice": 2.33
+    }
+   }
+  }
+ },
+ "en/lc-68": {
+  "lang": "en",
+  "id": "lc-68",
+  "name": "Bulbasaur",
+  "set": "Legendary Collection",
+  "number": "68",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 274833,
+    "avg": 2.43,
+    "low": 0.2,
+    "trend": 3.13,
+    "avg1": 7,
+    "avg7": 3.76,
+    "avg30": 2.71,
+    "avg-holo": 202.75,
+    "low-holo": 260,
+    "trend-holo": 461.11,
+    "avg1-holo": 250.5,
+    "avg7-holo": 544,
+    "avg30-holo": 257.21
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:20.901Z",
+    "normal": {
+     "productId": 84025,
+     "lowPrice": 2.09,
+     "midPrice": 6.7,
+     "highPrice": 96.34,
+     "marketPrice": 9.53,
+     "directLowPrice": 6.96
+    },
+    "reverse-holofoil": {
+     "productId": 84025,
+     "lowPrice": 399.95,
+     "midPrice": 499.99,
+     "highPrice": 1000,
+     "marketPrice": 500,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/dp3-77": {
+  "lang": "en",
+  "id": "dp3-77",
+  "name": "Bulbasaur",
+  "set": "Secret Wonders",
+  "number": "77",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 277830,
+    "avg": 0.66,
+    "low": 0.02,
+    "trend": 0.69,
+    "avg1": 1.32,
+    "avg7": 0.67,
+    "avg30": 0.63,
+    "avg-holo": null,
+    "low-holo": 9,
+    "trend-holo": 30.2,
+    "avg1-holo": 75,
+    "avg7-holo": 33.43,
+    "avg30-holo": 12.15
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:23.982Z",
+    "normal": {
+     "productId": 84034,
+     "lowPrice": 0.98,
+     "midPrice": 4,
+     "highPrice": 96.9,
+     "marketPrice": 8.25,
+     "directLowPrice": 3.65
+    },
+    "reverse-holofoil": {
+     "productId": 84034,
+     "lowPrice": 37.15,
+     "midPrice": 50,
+     "highPrice": 424.58,
+     "marketPrice": 62.81,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/pl3-93": {
+  "lang": "en",
+  "id": "pl3-93",
+  "name": "Bulbasaur",
+  "set": "Supreme Victors",
+  "number": "93",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.422Z",
+    "unit": "EUR",
+    "idProduct": 278784,
+    "avg": 0.68,
+    "low": 0.02,
+    "trend": 0.75,
+    "avg1": 0.7,
+    "avg7": 0.73,
+    "avg30": 0.69,
+    "avg-holo": 167.48,
+    "low-holo": 14,
+    "trend-holo": 61.7,
+    "avg1-holo": 34.95,
+    "avg7-holo": 57.3,
+    "avg30-holo": 35.32
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:24.893Z",
+    "normal": {
+     "productId": 84035,
+     "lowPrice": 1.8,
+     "midPrice": 4.05,
+     "highPrice": 4321,
+     "marketPrice": 4.72,
+     "directLowPrice": null
+    },
+    "reverse-holofoil": {
+     "productId": 84035,
+     "lowPrice": 92,
+     "midPrice": 115,
+     "highPrice": 149,
+     "marketPrice": 149,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/ecard1-94": {
+  "lang": "en",
+  "id": "ecard1-94",
+  "name": "Bulbasaur",
+  "set": "Expedition Base Set",
+  "number": "94",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 274969,
+    "avg": 15.33,
+    "low": 1.8,
+    "trend": 12.17,
+    "avg1": 7.24,
+    "avg7": 9.97,
+    "avg30": 14.21,
+    "avg-holo": 67.5,
+    "low-holo": 15.09,
+    "trend-holo": 82.84,
+    "avg1-holo": 38,
+    "avg7-holo": 63.29,
+    "avg30-holo": 68.21
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:20.988Z",
+    "normal": {
+     "productId": 84026,
+     "lowPrice": 30,
+     "midPrice": 49.99,
+     "highPrice": 4321,
+     "marketPrice": 44.7,
+     "directLowPrice": null
+    },
+    "reverse-holofoil": {
+     "productId": 84026,
+     "lowPrice": 181.66,
+     "midPrice": 249.99,
+     "highPrice": 330,
+     "marketPrice": 192.21,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/ecard1-95": {
+  "lang": "en",
+  "id": "ecard1-95",
+  "name": "Bulbasaur",
+  "set": "Expedition Base Set",
+  "number": "95",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.401Z",
+    "unit": "EUR",
+    "idProduct": 274969,
+    "avg": 15.33,
+    "low": 1.8,
+    "trend": 12.17,
+    "avg1": 7.24,
+    "avg7": 9.97,
+    "avg30": 14.21,
+    "avg-holo": 67.5,
+    "low-holo": 15.09,
+    "trend-holo": 82.84,
+    "avg1-holo": 38,
+    "avg7-holo": 63.29,
+    "avg30-holo": 68.21
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:20.988Z",
+    "normal": {
+     "productId": 84027,
+     "lowPrice": 47.45,
+     "midPrice": 117,
+     "highPrice": 1059.86,
+     "marketPrice": 80.39,
+     "directLowPrice": 821.48
+    },
+    "reverse-holofoil": {
+     "productId": 84027,
+     "lowPrice": 199.99,
+     "midPrice": 335.5,
+     "highPrice": 568,
+     "marketPrice": 600,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/me01-133": {
+  "lang": "en",
+  "id": "me01-133",
+  "name": "Bulbasaur",
+  "set": "Mega Evolution",
+  "number": "133",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.425Z",
+    "unit": "EUR",
+    "idProduct": 851204,
+    "avg": 23.94,
+    "low": 10.5,
+    "trend": 18.56,
+    "avg1": 17.72,
+    "avg7": 19.67,
+    "avg30": 23.02,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:34.636Z",
+    "holofoil": {
+     "productId": 654472,
+     "lowPrice": 12.86,
+     "midPrice": 17.38,
+     "highPrice": 4321,
+     "marketPrice": 14.99,
+     "directLowPrice": 19.56
+    }
+   }
+  }
+ },
+ "en/sv07-143": {
+  "lang": "en",
+  "id": "sv07-143",
+  "name": "Bulbasaur",
+  "set": "Stellar Crown",
+  "number": "143",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.425Z",
+    "unit": "EUR",
+    "idProduct": 785997,
+    "avg": 69.14,
+    "low": 42,
+    "trend": 67.32,
+    "avg1": 59.49,
+    "avg7": 66.55,
+    "avg30": 65.95,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:33.915Z",
+    "holofoil": {
+     "productId": 567418,
+     "lowPrice": 71.76,
+     "midPrice": 88,
+     "highPrice": 794.38,
+     "marketPrice": 75.64,
+     "directLowPrice": null
+    }
+   }
+  }
+ },
+ "en/sv03.5-166": {
+  "lang": "en",
+  "id": "sv03.5-166",
+  "name": "Bulbasaur",
+  "set": "151",
+  "number": "166",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 733761,
+    "avg": 67.42,
+    "low": 32.22,
+    "trend": 59.27,
+    "avg1": 69.95,
+    "avg7": 61.1,
+    "avg30": 63.32,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:33.361Z",
+    "holofoil": {
+     "productId": 516997,
+     "lowPrice": 44,
+     "midPrice": 61.89,
+     "highPrice": 4321,
+     "marketPrice": 50.97,
+     "directLowPrice": 57.22
+    }
+   }
+  }
+ },
+ "en/A3-210": {
+  "lang": "en",
+  "id": "A3-210",
+  "name": "Bulbasaur",
+  "set": "Celestial Guardians",
+  "number": "210",
+  "pricing": {
+   "cardmarket": null,
+   "tcgplayer": null
+  }
+ },
+ "en/A1-227": {
+  "lang": "en",
+  "id": "A1-227",
+  "name": "Bulbasaur",
+  "set": "Genetic Apex",
+  "number": "227",
+  "pricing": {
+   "cardmarket": null,
+   "tcgplayer": null
+  }
+ },
+ "en/smp-SM198": {
+  "lang": "en",
+  "id": "smp-SM198",
+  "name": "Bulbasaur",
+  "set": "SM Black Star Promos",
+  "number": "SM198",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.459Z",
+    "unit": "EUR",
+    "idProduct": 371999,
+    "avg": 15.64,
+    "low": 2.39,
+    "trend": 13.92,
+    "avg1": 7.99,
+    "avg7": 13.55,
+    "avg30": 12.92,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 6.14,
+    "avg1-holo": 7.9,
+    "avg7-holo": 5.95,
+    "avg30-holo": 5.59
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-23T22:16:29.507Z",
+    "holofoil": {
+     "productId": 188320,
+     "lowPrice": 19.98,
+     "midPrice": 26.89,
+     "highPrice": 96.95,
+     "marketPrice": 23.4,
+     "directLowPrice": 19.98
+    }
+   }
+  }
+ },
+ "en/swshp-SWSH231": {
+  "lang": "en",
+  "id": "swshp-SWSH231",
+  "name": "Bulbasaur",
+  "set": "SWSH Black Star Promos",
+  "number": "SWSH231",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-22T22:16:19.157Z",
+    "unit": "EUR",
+    "idProduct": 664337,
+    "avg": 6.11,
+    "low": 2,
+    "trend": 6.65,
+    "avg1": 10.26,
+    "avg7": 7.3,
+    "avg30": 6.48,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-22T22:16:31.600Z",
+    "holofoil": {
+     "productId": 275828,
+     "lowPrice": 8.99,
+     "midPrice": 12,
+     "highPrice": 127.35,
+     "marketPrice": 11.45,
+     "directLowPrice": 9.97
+    }
+   }
+  }
+ },
+ "en/swshp-SWSH303": {
+  "lang": "en",
+  "id": "swshp-SWSH303",
+  "name": "Bulbasaur",
+  "set": "SWSH Black Star Promos",
+  "number": "SWSH303",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-22T22:16:19.157Z",
+    "unit": "EUR",
+    "idProduct": 690365,
+    "avg": 89.95,
+    "low": 99.95,
+    "trend": 143.79,
+    "avg1": 89.95,
+    "avg7": 111.85,
+    "avg30": 92.51,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": {
+    "unit": "USD",
+    "updated": "2026-11-22T22:16:31.600Z",
+    "normal": {
+     "productId": 485843,
+     "lowPrice": 55,
+     "midPrice": 78.83,
+     "highPrice": 499.67,
+     "marketPrice": 80.2,
+     "directLowPrice": 75
+    }
+   }
+  }
+ },
+ "ja/PMCG1-001": {
+  "lang": "ja",
+  "id": "PMCG1-001",
+  "name": "フシギダネ",
+  "set": "拡張パック",
+  "number": "001",
+  "pricing": {
+   "cardmarket": null,
+   "tcgplayer": null
+  }
+ },
+ "ja/SM8b-001": {
+  "lang": "ja",
+  "id": "SM8b-001",
+  "name": "フシギダネ",
+  "set": "GXウルトラシャイニー",
+  "number": "001",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.459Z",
+    "unit": "EUR",
+    "idProduct": 550491,
+    "avg": 1.57,
+    "low": 0.6,
+    "trend": 1.48,
+    "avg1": 1.7,
+    "avg7": 1.65,
+    "avg30": 1.48,
+    "avg-holo": 10.08,
+    "low-holo": 0.99,
+    "trend-holo": 6.62,
+    "avg1-holo": 9.25,
+    "avg7-holo": 8.47,
+    "avg30-holo": 4.57
+   },
+   "tcgplayer": null
+  }
+ },
+ "ja/SM3p-001": {
+  "lang": "ja",
+  "id": "SM3p-001",
+  "name": "フシギダネ",
+  "set": "ひかる伝説",
+  "number": "001",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.428Z",
+    "unit": "EUR",
+    "idProduct": 560159,
+    "avg": 0.46,
+    "low": 0.05,
+    "trend": 0.28,
+    "avg1": 0.18,
+    "avg7": 0.31,
+    "avg30": 0.43,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": null
+  }
+ },
+ "ja/M1L-001": {
+  "lang": "ja",
+  "id": "M1L-001",
+  "name": "フシギダネ",
+  "set": "メガブレイブ",
+  "number": "001",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.414Z",
+    "unit": "EUR",
+    "idProduct": 840150,
+    "avg": 0.03,
+    "low": 0.02,
+    "trend": 0.03,
+    "avg1": 0.05,
+    "avg7": 0.04,
+    "avg30": 0.03,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": null
+  }
+ },
+ "ja/SV2a-001": {
+  "lang": "ja",
+  "id": "SV2a-001",
+  "name": "フシギダネ",
+  "set": "ポケモンカード151",
+  "number": "001",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.428Z",
+    "unit": "EUR",
+    "idProduct": 719442,
+    "avg": 0.14,
+    "low": 0.02,
+    "trend": 0.1,
+    "avg1": 0.02,
+    "avg7": 0.07,
+    "avg30": 0.14,
+    "avg-holo": 5.75,
+    "low-holo": 0.1,
+    "trend-holo": 8.33,
+    "avg1-holo": 1.45,
+    "avg7-holo": 8.87,
+    "avg30-holo": 6.54
+   },
+   "tcgplayer": null
+  }
+ },
+ "ja/SV-P-059": {
+  "lang": "ja",
+  "id": "SV-P-059",
+  "name": "フシギダネ",
+  "set": "スカーレット&バイオレット プロモカード",
+  "number": "059",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 720939,
+    "avg": null,
+    "low": 2,
+    "trend": 3.6,
+    "avg1": 3.6,
+    "avg7": 3.6,
+    "avg30": 3.6,
+    "avg-holo": 2.48,
+    "low-holo": 2,
+    "trend-holo": 2.35,
+    "avg1-holo": 3,
+    "avg7-holo": 2.39,
+    "avg30-holo": 2.58
+   },
+   "tcgplayer": null
+  }
+ },
+ "ja/M1L-064": {
+  "lang": "ja",
+  "id": "M1L-064",
+  "name": "フシギダネ",
+  "set": "メガブレイブ",
+  "number": "064",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.459Z",
+    "unit": "EUR",
+    "idProduct": 840359,
+    "avg": 7.14,
+    "low": 3.9,
+    "trend": 5.89,
+    "avg1": 5.64,
+    "avg7": 7.79,
+    "avg30": 6.97,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": null
+  }
+ },
+ "ja/M-P-101": {
+  "lang": "ja",
+  "id": "M-P-101",
+  "name": "フシギダネ",
+  "set": "メガ プロモカード",
+  "number": "101",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.428Z",
+    "unit": "EUR",
+    "idProduct": 891799,
+    "avg": 7.98,
+    "low": 3.29,
+    "trend": 4.59,
+    "avg1": 6.55,
+    "avg7": 5.64,
+    "avg30": 6.02,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": null
+  }
+ },
+ "ja/SV2a-166": {
+  "lang": "ja",
+  "id": "SV2a-166",
+  "name": "フシギダネ",
+  "set": "ポケモンカード151",
+  "number": "166",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.428Z",
+    "unit": "EUR",
+    "idProduct": 719619,
+    "avg": 19.17,
+    "low": 11.5,
+    "trend": 19.06,
+    "avg1": 14.44,
+    "avg7": 17.35,
+    "avg30": 18.98,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": null
+  }
+ },
+ "zh-tw/S10b-001": {
+  "lang": "zh-tw",
+  "id": "S10b-001",
+  "name": "妙蛙種子",
+  "set": "Pokémon GO",
+  "number": "001",
+  "pricing": {
+   "cardmarket": null,
+   "tcgplayer": null
+  }
+ },
+ "zh-tw/SV2a-001": {
+  "lang": "zh-tw",
+  "id": "SV2a-001",
+  "name": "妙蛙種子",
+  "set": "寶可夢卡牌151",
+  "number": "001",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.549Z",
+    "unit": "EUR",
+    "idProduct": 719442,
+    "avg": 0.14,
+    "low": 0.02,
+    "trend": 0.1,
+    "avg1": 0.02,
+    "avg7": 0.07,
+    "avg30": 0.14,
+    "avg-holo": 5.75,
+    "low-holo": 0.1,
+    "trend-holo": 8.33,
+    "avg1-holo": 1.45,
+    "avg7-holo": 8.87,
+    "avg30-holo": 6.54
+   },
+   "tcgplayer": null
+  }
+ },
+ "zh-tw/SV2a-166": {
+  "lang": "zh-tw",
+  "id": "SV2a-166",
+  "name": "妙蛙種子",
+  "set": "寶可夢卡牌151",
+  "number": "166",
+  "pricing": {
+   "cardmarket": {
+    "updated": "2026-11-23T22:16:19.425Z",
+    "unit": "EUR",
+    "idProduct": 719619,
+    "avg": 19.17,
+    "low": 11.5,
+    "trend": 19.06,
+    "avg1": 14.44,
+    "avg7": 17.35,
+    "avg30": 18.98,
+    "avg-holo": null,
+    "low-holo": null,
+    "trend-holo": 0,
+    "avg1-holo": null,
+    "avg7-holo": null,
+    "avg30-holo": null
+   },
+   "tcgplayer": null
+  }
+ }
+}

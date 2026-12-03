@@ -1,0 +1,17 @@
+# Secret: JustTCG API key. Copy it to each computer by hand.
+justtcg_key.txt
+
+# Python's temporary files
+__pycache__/
+*.pyc
+
+# Cached pages and full daily API responses (large; everything the dashboard uses is in the history files)
+data/raw/
+data/justtcg/*.json
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
