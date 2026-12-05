@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-03",
- "tcgdexDays": 26,
+ "tcgdexDays": 28,
  "cards": [
   {
    "row": 2,
@@ -20,9 +20,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F102+Expansion+Pack+Japanese+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 6.75,
-   "change3m": -0.11879895561357703,
-   "change1y": 1.1844660194174759,
+   "price": 6.51,
+   "change3m": -0.14342105263157895,
+   "change1y": 1.1067961165048543,
    "sold3m": 17,
    "sold1y": 79,
    "history": [
@@ -310,6 +310,11 @@
      "date": "2026-12-02",
      "price": 6.75,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 6.51,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -324,9 +329,9 @@
     "printing": "Normal - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -8.78,
-     "priceChange30d": -3.3,
-     "priceChange90d": -13.02,
+     "priceChange7d": -11.91,
+     "priceChange30d": -7.53,
+     "priceChange90d": -16.11,
      "minPrice1y": 3.09,
      "maxPrice1y": 8.19,
      "minPriceAllTime": 2.65,
@@ -476,6 +481,14 @@
      {
       "date": "2026-12-02",
       "price": 6.75
+     },
+     {
+      "date": "2026-12-03",
+      "price": 6.51
+     },
+     {
+      "date": "2026-12-04",
+      "price": 6.51
      }
     ]
    },
@@ -1038,6 +1051,11 @@
      "date": "2026-12-02",
      "price": 242.5,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 242.5,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -1203,6 +1221,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 242.5
+     },
+     {
+      "date": "2026-12-03",
+      "price": 242.5
+     },
+     {
+      "date": "2026-12-04",
       "price": 242.5
      }
     ]
@@ -1547,6 +1573,11 @@
      "date": "2026-12-02",
      "price": 7.86,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 7.86,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -1562,7 +1593,7 @@
     "condition": "Near Mint",
     "stats": {
      "priceChange7d": 0,
-     "priceChange30d": 4.24,
+     "priceChange30d": 2.61,
      "priceChange90d": 10.86,
      "minPrice1y": 4.13,
      "maxPrice1y": 7.86,
@@ -1712,6 +1743,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 7.86
+     },
+     {
+      "date": "2026-12-03",
+      "price": 7.86
+     },
+     {
+      "date": "2026-12-04",
       "price": 7.86
      }
     ]
@@ -2231,9 +2270,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+44%2F102+Base+Set+3rd+Print+%28Unlimited%29+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 4.57,
-   "change3m": 0.3601190476190477,
-   "change1y": 0.9869565217391307,
+   "price": 4.03,
+   "change3m": 0.3300330033003302,
+   "change1y": 0.7521739130434785,
    "sold3m": 440,
    "sold1y": 2113,
    "history": [
@@ -2521,6 +2560,11 @@
      "date": "2026-12-02",
      "price": 4.57,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4.03,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -2536,14 +2580,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 4.92,
+     "market": 4.03,
      "low": 0.34,
-     "mid": 2.53
+     "mid": 2.54
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 4.83,
-     "trend": 5.65,
+     "trend": 6.11,
      "avg30": 4.44
     },
     "since": "2026-11-03",
@@ -2666,6 +2710,19 @@
      {
       "date": "2026-12-01",
       "price": 4.92
+     },
+     {
+      "date": "2026-12-02",
+      "price": 4.75,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.57
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.03
      }
     ],
     "historyCardmarket": [
@@ -2787,6 +2844,19 @@
      {
       "date": "2026-12-01",
       "price": 5.65
+     },
+     {
+      "date": "2026-12-02",
+      "price": 5.88,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 6.11
+     },
+     {
+      "date": "2026-12-04",
+      "price": 6.11
      }
     ]
    },
@@ -2794,9 +2864,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 26.59,
-     "priceChange30d": 40.62,
-     "priceChange90d": 43.26,
+     "priceChange7d": 8.92,
+     "priceChange30d": 40.42,
+     "priceChange90d": 5.77,
      "minPrice1y": 1.9,
      "maxPrice1y": 5.54,
      "minPriceAllTime": 1.15,
@@ -2949,7 +3019,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 4.57
+      "price": 4.03
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.03
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.03
      }
     ]
    },
@@ -2982,9 +3060,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+44%2F102+Base+Set+2nd+Print+%28Shadowless%29+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Unlimited",
    "condition": "Near Mint",
-   "price": 21.98,
-   "change3m": 0.09735396904643032,
-   "change1y": 0.7626303127506013,
+   "price": 22.6,
+   "change3m": 0.14314618108244825,
+   "change1y": 0.8123496391339214,
    "sold3m": 34,
    "sold1y": 167,
    "history": [
@@ -3272,6 +3350,11 @@
      "date": "2026-12-02",
      "price": 21.98,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 22.6,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -3286,9 +3369,9 @@
     "printing": "Unlimited",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -2.35,
-     "priceChange30d": -3.47,
-     "priceChange90d": 26.39,
+     "priceChange7d": 0.4,
+     "priceChange30d": -0.18,
+     "priceChange90d": 11,
      "minPrice1y": 12.47,
      "maxPrice1y": 23.43,
      "minPriceAllTime": 11.71,
@@ -3442,6 +3525,14 @@
      {
       "date": "2026-12-02",
       "price": 21.98
+     },
+     {
+      "date": "2026-12-03",
+      "price": 22.6
+     },
+     {
+      "date": "2026-12-04",
+      "price": 22.6
      }
     ]
    },
@@ -3898,6 +3989,11 @@
      "date": "2026-12-02",
      "price": 5.95,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5.95,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -4067,6 +4163,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 5.95
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.95
+     },
+     {
+      "date": "2026-12-04",
       "price": 5.95
      }
     ]
@@ -4892,9 +4996,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+67%2F130+Base+Set+2+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 4.26,
-   "change3m": -0.14629258517034077,
-   "change1y": 0.6447876447876448,
+   "price": 5.2,
+   "change3m": -0.015151515151515164,
+   "change1y": 1.007722007722008,
    "sold3m": 85,
    "sold1y": 392,
    "history": [
@@ -5182,6 +5286,11 @@
      "date": "2026-12-02",
      "price": 4.26,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5.2,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -5197,9 +5306,9 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 4.38,
-     "low": 0.84,
-     "mid": 2
+     "market": 5.19,
+     "low": 0.77,
+     "mid": 2.03
     },
     "cardmarket": {
      "printing": "normal",
@@ -5327,6 +5436,19 @@
      {
       "date": "2026-12-01",
       "price": 4.38
+     },
+     {
+      "date": "2026-12-02",
+      "price": 4.32,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.27
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.19
      }
     ],
     "historyCardmarket": [
@@ -5448,6 +5570,19 @@
      {
       "date": "2026-12-01",
       "price": 2.17
+     },
+     {
+      "date": "2026-12-02",
+      "price": 2.17,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 2.17
+     },
+     {
+      "date": "2026-12-04",
+      "price": 2.17
      }
     ]
    },
@@ -5455,13 +5590,13 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -1.39,
-     "priceChange30d": -6.37,
-     "priceChange90d": -6.37,
+     "priceChange7d": 20.93,
+     "priceChange30d": 13.79,
+     "priceChange90d": 11.83,
      "minPrice1y": 1.98,
-     "maxPrice1y": 5.28,
+     "maxPrice1y": 5.31,
      "minPriceAllTime": 1.85,
-     "maxPriceAllTime": 5.28
+     "maxPriceAllTime": 5.31
     },
     "history": [
      {
@@ -5610,7 +5745,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 4.26
+      "price": 5.19
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.2
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.2
      }
     ]
    },
@@ -5644,7 +5787,7 @@
    "printing": "1st Edition",
    "condition": "Near Mint",
    "price": 44.37,
-   "change3m": 0.08563738683631025,
+   "change3m": 0.0827232796486091,
    "change1y": 0.5960431654676258,
    "sold3m": 19,
    "sold1y": 80,
@@ -5933,6 +6076,11 @@
      "date": "2026-12-02",
      "price": 44.37,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 44.37,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -5948,7 +6096,7 @@
     "condition": "Near Mint",
     "stats": {
      "priceChange7d": 0.75,
-     "priceChange30d": 4.97,
+     "priceChange30d": 5.57,
      "priceChange90d": 9.66,
      "minPrice1y": 26.32,
      "maxPrice1y": 44.37,
@@ -6103,6 +6251,14 @@
      {
       "date": "2026-12-02",
       "price": 44.37
+     },
+     {
+      "date": "2026-12-03",
+      "price": 44.37
+     },
+     {
+      "date": "2026-12-04",
+      "price": 44.37
      }
     ]
    },
@@ -6133,9 +6289,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Erika%27s+Bulbasaur+39%2F132+Gym+Challenge+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Unlimited",
    "condition": "Near Mint",
-   "price": 12.74,
-   "change3m": -0.008560311284046648,
-   "change1y": 0.3257023933402707,
+   "price": 12.77,
+   "change3m": -0.003900156006240305,
+   "change1y": 0.3288241415192508,
    "sold3m": 49,
    "sold1y": 191,
    "history": [
@@ -6423,6 +6579,11 @@
      "date": "2026-12-02",
      "price": 12.74,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 12.77,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -6437,9 +6598,9 @@
     "printing": "Unlimited",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 4.34,
-     "priceChange30d": 5.55,
-     "priceChange90d": -4.14,
+     "priceChange7d": 4.5,
+     "priceChange30d": 7.58,
+     "priceChange90d": -3.91,
      "minPrice1y": 9.02,
      "maxPrice1y": 15.45,
      "minPriceAllTime": 6.67,
@@ -6592,7 +6753,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 12.74
+      "price": 12.77
+     },
+     {
+      "date": "2026-12-03",
+      "price": 12.77
+     },
+     {
+      "date": "2026-12-04",
+      "price": 12.77
      }
     ]
    },
@@ -7382,9 +7551,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+68%2F110+Legendary+Collection+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 9.05,
-   "change3m": 0.18610747051114035,
-   "change1y": 2.415094339622642,
+   "price": 8.79,
+   "change3m": 0.13273195876288651,
+   "change1y": 2.316981132075471,
    "sold3m": 18,
    "sold1y": 91,
    "history": [
@@ -7672,6 +7841,11 @@
      "date": "2026-12-02",
      "price": 9.05,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 8.79,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -7687,14 +7861,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 9.4,
+     "market": 9.42,
      "low": 2.29,
      "mid": 6.9
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 2.65,
-     "trend": 2.61,
+     "trend": 2.46,
      "avg30": 2.64
     },
     "since": "2026-11-03",
@@ -7817,6 +7991,19 @@
      {
       "date": "2026-12-01",
       "price": 9.4
+     },
+     {
+      "date": "2026-12-02",
+      "price": 9.41,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 9.41
+     },
+     {
+      "date": "2026-12-04",
+      "price": 9.42
      }
     ],
     "historyCardmarket": [
@@ -7938,6 +8125,19 @@
      {
       "date": "2026-12-01",
       "price": 2.61
+     },
+     {
+      "date": "2026-12-02",
+      "price": 2.54,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 2.46
+     },
+     {
+      "date": "2026-12-04",
+      "price": 2.46
      }
     ]
    },
@@ -7945,9 +8145,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -2.27,
-     "priceChange30d": -6.8,
-     "priceChange90d": 25.52,
+     "priceChange7d": -3.62,
+     "priceChange30d": -10.58,
+     "priceChange90d": 21.91,
      "minPrice1y": 2.45,
      "maxPrice1y": 10.3,
      "minPriceAllTime": 2.16,
@@ -8101,6 +8301,14 @@
      {
       "date": "2026-12-02",
       "price": 9.05
+     },
+     {
+      "date": "2026-12-03",
+      "price": 8.79
+     },
+     {
+      "date": "2026-12-04",
+      "price": 8.79
      }
     ]
    },
@@ -8423,6 +8631,11 @@
      "date": "2026-12-02",
      "price": 500,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 500,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -8568,6 +8781,19 @@
      {
       "date": "2026-12-01",
       "price": 500.0
+     },
+     {
+      "date": "2026-12-02",
+      "price": 500.0,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 500.0
+     },
+     {
+      "date": "2026-12-04",
+      "price": 500.0
      }
     ],
     "historyCardmarket": [
@@ -8688,6 +8914,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 527.77
+     },
+     {
+      "date": "2026-12-02",
+      "price": 527.77,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 527.77
+     },
+     {
+      "date": "2026-12-04",
       "price": 527.77
      }
     ]
@@ -8851,6 +9090,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 500
+     },
+     {
+      "date": "2026-12-03",
+      "price": 500
+     },
+     {
+      "date": "2026-12-04",
       "price": 500
      }
     ]
@@ -9174,6 +9421,11 @@
      "date": "2026-12-02",
      "price": 44.65,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 44.65,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -9189,9 +9441,9 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 45.07,
+     "market": 45.19,
      "low": 30,
-     "mid": 45.07
+     "mid": 45
     },
     "cardmarket": {
      "printing": "normal",
@@ -9319,6 +9571,19 @@
      {
       "date": "2026-12-01",
       "price": 45.07
+     },
+     {
+      "date": "2026-12-02",
+      "price": 45.13,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 45.19
+     },
+     {
+      "date": "2026-12-04",
+      "price": 45.19
      }
     ],
     "historyCardmarket": [
@@ -9440,6 +9705,19 @@
      {
       "date": "2026-12-01",
       "price": 16.4
+     },
+     {
+      "date": "2026-12-02",
+      "price": 16.4,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 16.4
+     },
+     {
+      "date": "2026-12-04",
+      "price": 16.4
      }
     ]
    },
@@ -9447,7 +9725,7 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 1.09,
+     "priceChange7d": 0.27,
      "priceChange30d": 2.6,
      "priceChange90d": 3.45,
      "minPrice1y": 19.82,
@@ -9603,6 +9881,14 @@
      {
       "date": "2026-12-02",
       "price": 44.65
+     },
+     {
+      "date": "2026-12-03",
+      "price": 44.65
+     },
+     {
+      "date": "2026-12-04",
+      "price": 44.65
      }
     ]
    },
@@ -9636,7 +9922,7 @@
    "printing": "Reverse Holofoil",
    "condition": "Lightly Played",
    "price": 189.58,
-   "change3m": 0.12317080395758055,
+   "change3m": 0.09280608715702111,
    "change1y": 3.1757709251101325,
    "sold3m": 3,
    "sold1y": 8,
@@ -9925,6 +10211,11 @@
      "date": "2026-12-02",
      "price": 189.58,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 189.58,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -10069,6 +10360,19 @@
      {
       "date": "2026-12-01",
       "price": 189.58
+     },
+     {
+      "date": "2026-12-02",
+      "price": 189.58,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 189.58
+     },
+     {
+      "date": "2026-12-04",
+      "price": 189.58
      }
     ],
     "historyCardmarket": [
@@ -10189,6 +10493,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 82.84
+     },
+     {
+      "date": "2026-12-02",
+      "price": 82.84,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 82.84
+     },
+     {
+      "date": "2026-12-04",
       "price": 82.84
      }
     ]
@@ -10353,6 +10670,14 @@
      {
       "date": "2026-12-02",
       "price": 189.58
+     },
+     {
+      "date": "2026-12-03",
+      "price": 189.58
+     },
+     {
+      "date": "2026-12-04",
+      "price": 189.58
      }
     ]
    },
@@ -10386,7 +10711,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 81.52,
-   "change3m": 0.19688738804874462,
+   "change3m": 0.17497837993658116,
    "change1y": 1.5789307181271748,
    "sold3m": 6,
    "sold1y": 72,
@@ -10675,6 +11000,11 @@
      "date": "2026-12-02",
      "price": 81.52,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 81.52,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -10690,9 +11020,9 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 80.93,
+     "market": 81.52,
      "low": 47.45,
-     "mid": 106.94
+     "mid": 105
     },
     "cardmarket": {
      "printing": "normal",
@@ -10820,6 +11150,19 @@
      {
       "date": "2026-12-01",
       "price": 80.93
+     },
+     {
+      "date": "2026-12-02",
+      "price": 81.22,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 81.52
+     },
+     {
+      "date": "2026-12-04",
+      "price": 81.52
      }
     ],
     "historyCardmarket": [
@@ -10941,6 +11284,19 @@
      {
       "date": "2026-12-01",
       "price": 16.4
+     },
+     {
+      "date": "2026-12-02",
+      "price": 16.4,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 16.4
+     },
+     {
+      "date": "2026-12-04",
+      "price": 16.4
      }
     ]
    },
@@ -10949,7 +11305,7 @@
     "condition": "Near Mint",
     "stats": {
      "priceChange7d": 1.41,
-     "priceChange30d": 17.41,
+     "priceChange30d": 17.85,
      "priceChange90d": 21.71,
      "minPrice1y": 29.9,
      "maxPrice1y": 81.52,
@@ -11103,6 +11459,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 81.52
+     },
+     {
+      "date": "2026-12-03",
+      "price": 81.52
+     },
+     {
+      "date": "2026-12-04",
       "price": 81.52
      }
     ]
@@ -11426,6 +11790,11 @@
      "date": "2026-12-02",
      "price": 600,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 600,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -11442,8 +11811,8 @@
     "tcgplayer": {
      "printing": "reverse-holofoil",
      "market": 600,
-     "low": 199.99,
-     "mid": 450
+     "low": 264.98,
+     "mid": 508.55
     },
     "cardmarket": {
      "printing": "holo",
@@ -11571,6 +11940,19 @@
      {
       "date": "2026-12-01",
       "price": 600.0
+     },
+     {
+      "date": "2026-12-02",
+      "price": 600.0,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 600.0
+     },
+     {
+      "date": "2026-12-04",
+      "price": 600.0
      }
     ],
     "historyCardmarket": [
@@ -11691,6 +12073,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 82.84
+     },
+     {
+      "date": "2026-12-02",
+      "price": 82.84,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 82.84
+     },
+     {
+      "date": "2026-12-04",
       "price": 82.84
      }
     ]
@@ -11855,6 +12250,14 @@
      {
       "date": "2026-12-02",
       "price": 600
+     },
+     {
+      "date": "2026-12-03",
+      "price": 600
+     },
+     {
+      "date": "2026-12-04",
+      "price": 600
      }
     ]
    },
@@ -11971,9 +12374,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+39%2F95+EX+Team+Magma+vs+Team+Aqua+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 23.84,
-   "change3m": -0.008731808731808767,
-   "change1y": 0.7871064467766117,
+   "price": 23.82,
+   "change3m": -0.009563409563409581,
+   "change1y": 0.7856071964017991,
    "sold3m": 20,
    "sold1y": 86,
    "history": [
@@ -12261,6 +12664,11 @@
      "date": "2026-12-02",
      "price": 23.84,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 23.82,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -12276,9 +12684,9 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 23.55,
+     "market": 23.79,
      "low": 21.99,
-     "mid": 25.97
+     "mid": 26.6
     },
     "cardmarket": {
      "printing": "normal",
@@ -12406,6 +12814,19 @@
      {
       "date": "2026-12-01",
       "price": 23.55
+     },
+     {
+      "date": "2026-12-02",
+      "price": 23.67,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 23.79
+     },
+     {
+      "date": "2026-12-04",
+      "price": 23.79
      }
     ],
     "historyCardmarket": [
@@ -12527,6 +12948,19 @@
      {
       "date": "2026-12-01",
       "price": 2.29
+     },
+     {
+      "date": "2026-12-02",
+      "price": 2.29,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 2.29
+     },
+     {
+      "date": "2026-12-04",
+      "price": 2.29
      }
     ]
    },
@@ -12534,9 +12968,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 1.36,
-     "priceChange30d": 0.68,
-     "priceChange90d": -0.08,
+     "priceChange7d": 0.34,
+     "priceChange30d": 0.29,
+     "priceChange90d": -0.17,
      "minPrice1y": 12.86,
      "maxPrice1y": 25.01,
      "minPriceAllTime": 4.47,
@@ -12690,6 +13124,14 @@
      {
       "date": "2026-12-02",
       "price": 23.84
+     },
+     {
+      "date": "2026-12-03",
+      "price": 23.82
+     },
+     {
+      "date": "2026-12-04",
+      "price": 23.82
      }
     ]
    },
@@ -12722,9 +13164,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+39%2F95+EX+Team+Magma+vs+Team+Aqua+Reverse+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Reverse Holofoil",
    "condition": "Near Mint",
-   "price": 323.64,
-   "change3m": 0.1987110633727174,
-   "change1y": 0.1987110633727174,
+   "price": 309.99,
+   "change3m": 0.14815363531982664,
+   "change1y": 0.14815363531982664,
    "sold3m": 2,
    "sold1y": 3,
    "history": [
@@ -12842,6 +13284,11 @@
      "date": "2026-12-02",
      "price": 323.64,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 309.99,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -12857,7 +13304,7 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "reverse-holofoil",
-     "market": 323.65,
+     "market": 309.99,
      "low": 350,
      "mid": 575
     },
@@ -12987,6 +13434,19 @@
      {
       "date": "2026-12-01",
       "price": 323.65
+     },
+     {
+      "date": "2026-12-02",
+      "price": 323.65,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 323.65
+     },
+     {
+      "date": "2026-12-04",
+      "price": 309.99
      }
     ],
     "historyCardmarket": [
@@ -13108,6 +13568,19 @@
      {
       "date": "2026-12-01",
       "price": 26.54
+     },
+     {
+      "date": "2026-12-02",
+      "price": 26.54,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 26.54
+     },
+     {
+      "date": "2026-12-04",
+      "price": 26.54
      }
     ]
    },
@@ -13115,9 +13588,9 @@
     "printing": "Reverse Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0,
-     "priceChange30d": 0,
-     "priceChange90d": 19.87,
+     "priceChange7d": -4.22,
+     "priceChange30d": -4.22,
+     "priceChange90d": 14.82,
      "minPrice1y": 269.99,
      "maxPrice1y": 330.11,
      "minPriceAllTime": 69.69,
@@ -13270,7 +13743,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 323.64
+      "price": 309.99
+     },
+     {
+      "date": "2026-12-03",
+      "price": 309.99
+     },
+     {
+      "date": "2026-12-04",
+      "price": 309.99
      }
     ]
    },
@@ -13676,7 +14157,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 14.42,
-   "change3m": -0.12126751980499696,
+   "change3m": -0.11965811965811961,
    "change1y": 1.074820143884892,
    "sold3m": 36,
    "sold1y": 150,
@@ -13965,6 +14446,11 @@
      "date": "2026-12-02",
      "price": 14.42,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 14.42,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -13980,8 +14466,8 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 14.42,
-     "low": 9.5,
+     "market": 14.5,
+     "low": 9,
      "mid": 14.42
     },
     "cardmarket": {
@@ -14110,6 +14596,19 @@
      {
       "date": "2026-12-01",
       "price": 14.42
+     },
+     {
+      "date": "2026-12-02",
+      "price": 14.46,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 14.5
+     },
+     {
+      "date": "2026-12-04",
+      "price": 14.5
      }
     ],
     "historyCardmarket": [
@@ -14231,6 +14730,19 @@
      {
       "date": "2026-12-01",
       "price": 4.07
+     },
+     {
+      "date": "2026-12-02",
+      "price": 4.07,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.07
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.07
      }
     ]
    },
@@ -14238,9 +14750,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -0.35,
-     "priceChange30d": -6.97,
-     "priceChange90d": -12.13,
+     "priceChange7d": -0.21,
+     "priceChange30d": -6.91,
+     "priceChange90d": -13.96,
      "minPrice1y": 6.71,
      "maxPrice1y": 17.48,
      "minPriceAllTime": 3.54,
@@ -14393,6 +14905,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 14.42
+     },
+     {
+      "date": "2026-12-03",
+      "price": 14.42
+     },
+     {
+      "date": "2026-12-04",
       "price": 14.42
      }
     ]
@@ -14427,7 +14947,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 14.42,
-   "change3m": -0.12126751980499696,
+   "change3m": -0.11965811965811961,
    "change1y": 1.074820143884892,
    "sold3m": 36,
    "sold1y": 150,
@@ -14716,6 +15236,11 @@
      "date": "2026-12-02",
      "price": 14.42,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 14.42,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -14731,8 +15256,8 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 14.42,
-     "low": 9.5,
+     "market": 14.5,
+     "low": 9,
      "mid": 14.42
     },
     "cardmarket": {
@@ -14861,6 +15386,19 @@
      {
       "date": "2026-12-01",
       "price": 14.42
+     },
+     {
+      "date": "2026-12-02",
+      "price": 14.46,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 14.5
+     },
+     {
+      "date": "2026-12-04",
+      "price": 14.5
      }
     ],
     "historyCardmarket": [
@@ -14982,6 +15520,19 @@
      {
       "date": "2026-12-01",
       "price": 4.07
+     },
+     {
+      "date": "2026-12-02",
+      "price": 4.07,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.07
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.07
      }
     ]
    },
@@ -14989,9 +15540,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -0.35,
-     "priceChange30d": -6.97,
-     "priceChange90d": -12.13,
+     "priceChange7d": -0.21,
+     "priceChange30d": -6.91,
+     "priceChange90d": -13.96,
      "minPrice1y": 6.71,
      "maxPrice1y": 17.48,
      "minPriceAllTime": 3.54,
@@ -15144,6 +15695,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 14.42
+     },
+     {
+      "date": "2026-12-03",
+      "price": 14.42
+     },
+     {
+      "date": "2026-12-04",
       "price": 14.42
      }
     ]
@@ -15178,7 +15737,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 14.42,
-   "change3m": -0.12126751980499696,
+   "change3m": -0.11965811965811961,
    "change1y": 1.074820143884892,
    "sold3m": 36,
    "sold1y": 150,
@@ -15467,6 +16026,11 @@
      "date": "2026-12-02",
      "price": 14.42,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 14.42,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -15482,8 +16046,8 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 14.42,
-     "low": 9.5,
+     "market": 14.5,
+     "low": 9,
      "mid": 14.42
     },
     "cardmarket": {
@@ -15612,6 +16176,19 @@
      {
       "date": "2026-12-01",
       "price": 14.42
+     },
+     {
+      "date": "2026-12-02",
+      "price": 14.46,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 14.5
+     },
+     {
+      "date": "2026-12-04",
+      "price": 14.5
      }
     ],
     "historyCardmarket": [
@@ -15733,6 +16310,19 @@
      {
       "date": "2026-12-01",
       "price": 4.07
+     },
+     {
+      "date": "2026-12-02",
+      "price": 4.07,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.07
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.07
      }
     ]
    },
@@ -15740,9 +16330,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -0.35,
-     "priceChange30d": -6.97,
-     "priceChange90d": -12.13,
+     "priceChange7d": -0.21,
+     "priceChange30d": -6.91,
+     "priceChange90d": -13.96,
      "minPrice1y": 6.71,
      "maxPrice1y": 17.48,
      "minPriceAllTime": 3.54,
@@ -15895,6 +16485,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 14.42
+     },
+     {
+      "date": "2026-12-03",
+      "price": 14.42
+     },
+     {
+      "date": "2026-12-04",
       "price": 14.42
      }
     ]
@@ -16218,6 +16816,11 @@
      "date": "2026-12-02",
      "price": 138.34,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 138.34,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -16363,6 +16966,19 @@
      {
       "date": "2026-12-01",
       "price": 138.34
+     },
+     {
+      "date": "2026-12-02",
+      "price": 138.34,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 138.34
+     },
+     {
+      "date": "2026-12-04",
+      "price": 138.34
      }
     ],
     "historyCardmarket": [
@@ -16483,6 +17099,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 96.38
+     },
+     {
+      "date": "2026-12-02",
+      "price": 96.38,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 96.38
+     },
+     {
+      "date": "2026-12-04",
       "price": 96.38
      }
     ]
@@ -16647,6 +17276,14 @@
      {
       "date": "2026-12-02",
       "price": 138.34
+     },
+     {
+      "date": "2026-12-03",
+      "price": 138.34
+     },
+     {
+      "date": "2026-12-04",
+      "price": 138.34
      }
     ]
    },
@@ -16679,9 +17316,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+55%2F112+EX+FireRed+%26+LeafGreen+Standard+%2807W-EW0-6MF%29+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 5.25,
-   "change3m": -0.057450628366247806,
-   "change1y": 2.0,
+   "price": 5.14,
+   "change3m": -0.06884057971014491,
+   "change1y": 1.937142857142857,
    "sold3m": 74,
    "sold1y": 283,
    "history": [
@@ -16969,6 +17606,11 @@
      "date": "2026-12-02",
      "price": 5.25,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5.14,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -16984,14 +17626,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 5.07,
-     "low": 2,
-     "mid": 5.08
+     "market": 5.33,
+     "low": 1.98,
+     "mid": 5.09
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 1.66,
-     "trend": 1.84,
+     "trend": 1.69,
      "avg30": 1.78
     },
     "since": "2026-11-03",
@@ -17114,6 +17756,19 @@
      {
       "date": "2026-12-01",
       "price": 5.07
+     },
+     {
+      "date": "2026-12-02",
+      "price": 5.18,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.29
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.33
      }
     ],
     "historyCardmarket": [
@@ -17235,6 +17890,19 @@
      {
       "date": "2026-12-01",
       "price": 1.84
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.77,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.69
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.69
      }
     ]
    },
@@ -17242,10 +17910,10 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 5.63,
-     "priceChange30d": 5.21,
-     "priceChange90d": -4.02,
-     "minPrice1y": 1.58,
+     "priceChange7d": 2.39,
+     "priceChange30d": 3.01,
+     "priceChange90d": -5.51,
+     "minPrice1y": 1.64,
      "maxPrice1y": 7.13,
      "minPriceAllTime": 1.01,
      "maxPriceAllTime": 7.13
@@ -17397,7 +18065,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 5.25
+      "price": 5.29
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.14
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.14
      }
     ]
    },
@@ -17430,9 +18106,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+55%2F112+EX+FireRed+%26+LeafGreen+Standard+%2807W-EW0-71B%29+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 5.25,
-   "change3m": -0.057450628366247806,
-   "change1y": 2.0,
+   "price": 5.14,
+   "change3m": -0.06884057971014491,
+   "change1y": 1.937142857142857,
    "sold3m": 74,
    "sold1y": 283,
    "history": [
@@ -17720,6 +18396,11 @@
      "date": "2026-12-02",
      "price": 5.25,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5.14,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -17735,14 +18416,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 5.07,
-     "low": 2,
-     "mid": 5.08
+     "market": 5.33,
+     "low": 1.98,
+     "mid": 5.09
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 1.66,
-     "trend": 1.84,
+     "trend": 1.69,
      "avg30": 1.78
     },
     "since": "2026-11-03",
@@ -17865,6 +18546,19 @@
      {
       "date": "2026-12-01",
       "price": 5.07
+     },
+     {
+      "date": "2026-12-02",
+      "price": 5.18,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.29
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.33
      }
     ],
     "historyCardmarket": [
@@ -17986,6 +18680,19 @@
      {
       "date": "2026-12-01",
       "price": 1.84
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.77,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.69
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.69
      }
     ]
    },
@@ -17993,10 +18700,10 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 5.63,
-     "priceChange30d": 5.21,
-     "priceChange90d": -4.02,
-     "minPrice1y": 1.58,
+     "priceChange7d": 2.39,
+     "priceChange30d": 3.01,
+     "priceChange90d": -5.51,
+     "minPrice1y": 1.64,
      "maxPrice1y": 7.13,
      "minPriceAllTime": 1.01,
      "maxPriceAllTime": 7.13
@@ -18148,7 +18855,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 5.25
+      "price": 5.29
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.14
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.14
      }
     ]
    },
@@ -18181,9 +18896,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+55%2F112+EX+FireRed+%26+LeafGreen+Standard+%2807W-EW0-WCR%29+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 5.25,
-   "change3m": -0.057450628366247806,
-   "change1y": 2.0,
+   "price": 5.14,
+   "change3m": -0.06884057971014491,
+   "change1y": 1.937142857142857,
    "sold3m": 74,
    "sold1y": 283,
    "history": [
@@ -18471,6 +19186,11 @@
      "date": "2026-12-02",
      "price": 5.25,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5.14,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -18486,14 +19206,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 5.07,
-     "low": 2,
-     "mid": 5.08
+     "market": 5.33,
+     "low": 1.98,
+     "mid": 5.09
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 1.66,
-     "trend": 1.84,
+     "trend": 1.69,
      "avg30": 1.78
     },
     "since": "2026-11-03",
@@ -18616,6 +19336,19 @@
      {
       "date": "2026-12-01",
       "price": 5.07
+     },
+     {
+      "date": "2026-12-02",
+      "price": 5.18,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.29
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.33
      }
     ],
     "historyCardmarket": [
@@ -18737,6 +19470,19 @@
      {
       "date": "2026-12-01",
       "price": 1.84
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.77,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.69
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.69
      }
     ]
    },
@@ -18744,10 +19490,10 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 5.63,
-     "priceChange30d": 5.21,
-     "priceChange90d": -4.02,
-     "minPrice1y": 1.58,
+     "priceChange7d": 2.39,
+     "priceChange30d": 3.01,
+     "priceChange90d": -5.51,
+     "minPrice1y": 1.64,
      "maxPrice1y": 7.13,
      "minPriceAllTime": 1.01,
      "maxPriceAllTime": 7.13
@@ -18899,7 +19645,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 5.25
+      "price": 5.29
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.14
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.14
      }
     ]
    },
@@ -19222,6 +19976,11 @@
      "date": "2026-12-02",
      "price": 139.99,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 139.99,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -19238,8 +19997,8 @@
     "tcgplayer": {
      "printing": "reverse-holofoil",
      "market": 139.99,
-     "low": 91.6,
-     "mid": 395
+     "low": 289.99,
+     "mid": 494.99
     },
     "cardmarket": {
      "printing": "holo",
@@ -19367,6 +20126,19 @@
      {
       "date": "2026-12-01",
       "price": 139.99
+     },
+     {
+      "date": "2026-12-02",
+      "price": 139.99,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 139.99
+     },
+     {
+      "date": "2026-12-04",
+      "price": 139.99
      }
     ],
     "historyCardmarket": [
@@ -19487,6 +20259,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 89.32
+     },
+     {
+      "date": "2026-12-02",
+      "price": 89.32,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 89.32
+     },
+     {
+      "date": "2026-12-04",
       "price": 89.32
      }
     ]
@@ -19651,6 +20436,14 @@
      {
       "date": "2026-12-02",
       "price": 139.99
+     },
+     {
+      "date": "2026-12-03",
+      "price": 139.99
+     },
+     {
+      "date": "2026-12-04",
+      "price": 139.99
      }
     ]
    },
@@ -19730,7 +20523,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 49.08,
-   "change3m": 0.0010197838058331053,
+   "change3m": 0.013421432996076782,
    "change1y": 1.9214285714285715,
    "sold3m": 13,
    "sold1y": 52,
@@ -20019,6 +20812,11 @@
      "date": "2026-12-02",
      "price": 49.08,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 49.08,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -20034,7 +20832,7 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 49.28,
+     "market": 49.08,
      "low": 33.17,
      "mid": 50
     },
@@ -20164,6 +20962,19 @@
      {
       "date": "2026-12-01",
       "price": 49.28
+     },
+     {
+      "date": "2026-12-02",
+      "price": 49.18,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 49.08
+     },
+     {
+      "date": "2026-12-04",
+      "price": 49.08
      }
     ],
     "historyCardmarket": [
@@ -20285,6 +21096,19 @@
      {
       "date": "2026-12-01",
       "price": 25.43
+     },
+     {
+      "date": "2026-12-02",
+      "price": 25.43,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 25.43
+     },
+     {
+      "date": "2026-12-04",
+      "price": 25.43
      }
     ]
    },
@@ -20292,9 +21116,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -0.14,
-     "priceChange30d": -0.95,
-     "priceChange90d": 0.1,
+     "priceChange7d": -0.41,
+     "priceChange30d": -1.43,
+     "priceChange90d": 0.27,
      "minPrice1y": 15.18,
      "maxPrice1y": 49.99,
      "minPriceAllTime": 9.05,
@@ -20447,6 +21271,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 49.08
+     },
+     {
+      "date": "2026-12-03",
+      "price": 49.08
+     },
+     {
+      "date": "2026-12-04",
       "price": 49.08
      }
     ]
@@ -20983,9 +21815,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+45%2F100+EX+Crystal+Guardians+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 11.48,
-   "change3m": -0.0704453441295546,
-   "change1y": 0.9038142620232172,
+   "price": 11.72,
+   "change3m": -0.007620660457239615,
+   "change1y": 0.9436152570480929,
    "sold3m": 62,
    "sold1y": 273,
    "history": [
@@ -21273,6 +22105,11 @@
      "date": "2026-12-02",
      "price": 11.48,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 11.72,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -21288,14 +22125,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 11.61,
+     "market": 11.73,
      "low": 4.5,
-     "mid": 7.77
+     "mid": 8.4
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 3.31,
-     "trend": 2.57,
+     "trend": 2.14,
      "avg30": 2.55
     },
     "since": "2026-11-03",
@@ -21418,6 +22255,19 @@
      {
       "date": "2026-12-01",
       "price": 11.61
+     },
+     {
+      "date": "2026-12-02",
+      "price": 11.55,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 11.49
+     },
+     {
+      "date": "2026-12-04",
+      "price": 11.73
      }
     ],
     "historyCardmarket": [
@@ -21539,6 +22389,19 @@
      {
       "date": "2026-12-01",
       "price": 2.57
+     },
+     {
+      "date": "2026-12-02",
+      "price": 2.35,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 2.14
+     },
+     {
+      "date": "2026-12-04",
+      "price": 2.14
      }
     ]
    },
@@ -21546,9 +22409,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -3.2,
-     "priceChange30d": -7.79,
-     "priceChange90d": -5.05,
+     "priceChange7d": 1.56,
+     "priceChange30d": -6.54,
+     "priceChange90d": -3.62,
      "minPrice1y": 5.89,
      "maxPrice1y": 12.98,
      "minPriceAllTime": 1.85,
@@ -21701,7 +22564,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 11.48
+      "price": 11.72
+     },
+     {
+      "date": "2026-12-03",
+      "price": 11.72
+     },
+     {
+      "date": "2026-12-04",
+      "price": 11.72
      }
     ]
    },
@@ -21774,9 +22645,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+46%2F100+EX+Crystal+Guardians+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 4.2,
-   "change3m": -0.025522041763340938,
-   "change1y": 1.3728813559322035,
+   "price": 4.25,
+   "change3m": 0.0023584905660376855,
+   "change1y": 1.4011299435028248,
    "sold3m": 30,
    "sold1y": 140,
    "history": [
@@ -22064,6 +22935,11 @@
      "date": "2026-12-02",
      "price": 4.2,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4.25,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -22079,14 +22955,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 4.14,
+     "market": 4.2,
      "low": 1.48,
-     "mid": 3.8
+     "mid": 4
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 1.93,
-     "trend": 1.17,
+     "trend": 0.97,
      "avg30": 1.64
     },
     "since": "2026-11-03",
@@ -22209,6 +23085,19 @@
      {
       "date": "2026-12-01",
       "price": 4.14
+     },
+     {
+      "date": "2026-12-02",
+      "price": 4.17,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.2
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.2
      }
     ],
     "historyCardmarket": [
@@ -22330,6 +23219,19 @@
      {
       "date": "2026-12-01",
       "price": 1.17
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.07,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.97
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.97
      }
     ]
    },
@@ -22337,9 +23239,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0.96,
-     "priceChange30d": -0.24,
-     "priceChange90d": -0.24,
+     "priceChange7d": 2.91,
+     "priceChange30d": 0.95,
+     "priceChange90d": -0.23,
      "minPrice1y": 1.66,
      "maxPrice1y": 4.38,
      "minPriceAllTime": 0.87,
@@ -22493,6 +23395,14 @@
      {
       "date": "2026-12-02",
       "price": 4.2
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.25
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.25
      }
     ]
    },
@@ -22788,6 +23698,11 @@
      "date": "2026-12-02",
      "price": 20,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 20,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -22952,6 +23867,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 20
+     },
+     {
+      "date": "2026-12-03",
+      "price": 20
+     },
+     {
+      "date": "2026-12-04",
       "price": 20
      }
     ]
@@ -23148,6 +24071,11 @@
      "date": "2026-12-02",
      "price": 15.99,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 15.99,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -23161,7 +24089,7 @@
     "condition": "Near Mint",
     "stats": {
      "priceChange7d": null,
-     "priceChange30d": 0,
+     "priceChange30d": null,
      "priceChange90d": 0,
      "minPrice1y": 15.53,
      "maxPrice1y": 15.99,
@@ -23300,6 +24228,14 @@
      {
       "date": "2026-12-02",
       "price": 15.99
+     },
+     {
+      "date": "2026-12-03",
+      "price": 15.99
+     },
+     {
+      "date": "2026-12-04",
+      "price": 15.99
      }
     ]
    },
@@ -23330,9 +24266,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+77%2F132+Secret+Wonders+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 5.08,
-   "change3m": 0.11159737417943102,
-   "change1y": 1.3738317757009344,
+   "price": 5.03,
+   "change3m": 0.1278026905829597,
+   "change1y": 1.3504672897196262,
    "sold3m": 48,
    "sold1y": 235,
    "history": [
@@ -23620,6 +24556,11 @@
      "date": "2026-12-02",
      "price": 5.08,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5.03,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -23635,14 +24576,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 5.21,
+     "market": 5.26,
      "low": 0.98,
-     "mid": 3.65
+     "mid": 4
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 0.66,
-     "trend": 0.8,
+     "trend": 0.77,
      "avg30": 0.65
     },
     "since": "2026-11-03",
@@ -23765,6 +24706,19 @@
      {
       "date": "2026-12-01",
       "price": 5.21
+     },
+     {
+      "date": "2026-12-02",
+      "price": 5.23,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.26
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.26
      }
     ],
     "historyCardmarket": [
@@ -23886,6 +24840,19 @@
      {
       "date": "2026-12-01",
       "price": 0.8
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.79,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.77
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.77
      }
     ]
    },
@@ -23893,9 +24860,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -41.94,
-     "priceChange30d": -35.37,
-     "priceChange90d": -22.09,
+     "priceChange7d": -42.71,
+     "priceChange30d": -35.6,
+     "priceChange90d": -14.89,
      "minPrice1y": 1.84,
      "maxPrice1y": 8.86,
      "minPriceAllTime": 0.98,
@@ -24049,6 +25016,14 @@
      {
       "date": "2026-12-02",
       "price": 5.08
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.03
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.03
      }
     ]
    },
@@ -24371,6 +25346,11 @@
      "date": "2026-12-02",
      "price": 62.81,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 62.81,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -24516,6 +25496,19 @@
      {
       "date": "2026-12-01",
       "price": 62.81
+     },
+     {
+      "date": "2026-12-02",
+      "price": 62.81,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 62.81
+     },
+     {
+      "date": "2026-12-04",
+      "price": 62.81
      }
     ],
     "historyCardmarket": [
@@ -24636,6 +25629,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 30.2
+     },
+     {
+      "date": "2026-12-02",
+      "price": 30.2,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 30.2
+     },
+     {
+      "date": "2026-12-04",
       "price": 30.2
      }
     ]
@@ -24799,6 +25805,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 62.81
+     },
+     {
+      "date": "2026-12-03",
+      "price": 62.81
+     },
+     {
+      "date": "2026-12-04",
       "price": 62.81
      }
     ]
@@ -25404,9 +26418,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+93%2F147+Supreme+Victors+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 4.62,
-   "change3m": 0.1464019851116625,
-   "change1y": 1.6101694915254237,
+   "price": 4.56,
+   "change3m": 0.1287128712871286,
+   "change1y": 1.5762711864406778,
    "sold3m": 41,
    "sold1y": 175,
    "history": [
@@ -25694,6 +26708,11 @@
      "date": "2026-12-02",
      "price": 4.62,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4.56,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -25709,14 +26728,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 4.65,
-     "low": 1.8,
-     "mid": 3.99
+     "market": 4.62,
+     "low": 1.98,
+     "mid": 4.18
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 0.68,
-     "trend": 0.91,
+     "trend": 1,
      "avg30": 0.69
     },
     "since": "2026-11-03",
@@ -25839,6 +26858,19 @@
      {
       "date": "2026-12-01",
       "price": 4.65
+     },
+     {
+      "date": "2026-12-02",
+      "price": 4.65,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.65
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.62
      }
     ],
     "historyCardmarket": [
@@ -25960,6 +26992,19 @@
      {
       "date": "2026-12-01",
       "price": 0.91
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.96,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.0
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.0
      }
     ]
    },
@@ -25967,9 +27012,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -0.43,
-     "priceChange30d": 10.26,
-     "priceChange90d": 14.64,
+     "priceChange7d": -1.72,
+     "priceChange30d": 9.09,
+     "priceChange90d": 14.29,
      "minPrice1y": 1.72,
      "maxPrice1y": 4.84,
      "minPriceAllTime": 1.35,
@@ -26122,7 +27167,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 4.62
+      "price": 4.59
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.56
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.56
      }
     ]
    },
@@ -26445,6 +27498,11 @@
      "date": "2026-12-02",
      "price": 149,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 149,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -26462,7 +27520,7 @@
      "printing": "reverse-holofoil",
      "market": 149,
      "low": 58.46,
-     "mid": 92
+     "mid": 84.24
     },
     "cardmarket": {
      "printing": "holo",
@@ -26590,6 +27648,19 @@
      {
       "date": "2026-12-01",
       "price": 149.0
+     },
+     {
+      "date": "2026-12-02",
+      "price": 149.0,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 149.0
+     },
+     {
+      "date": "2026-12-04",
+      "price": 149.0
      }
     ],
     "historyCardmarket": [
@@ -26710,6 +27781,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 57.41
+     },
+     {
+      "date": "2026-12-02",
+      "price": 57.41,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 57.41
+     },
+     {
+      "date": "2026-12-04",
       "price": 57.41
      }
     ]
@@ -26873,6 +27957,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 149
+     },
+     {
+      "date": "2026-12-03",
+      "price": 149
+     },
+     {
+      "date": "2026-12-04",
       "price": 149
      }
     ]
@@ -27129,6 +28221,11 @@
      "date": "2026-12-02",
      "price": 8.5,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 8.5,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -27294,6 +28391,14 @@
      {
       "date": "2026-12-02",
       "price": 8.5
+     },
+     {
+      "date": "2026-12-03",
+      "price": 8.5
+     },
+     {
+      "date": "2026-12-04",
+      "price": 8.5
      }
     ]
    },
@@ -27325,7 +28430,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 8.44,
-   "change3m": -0.1153039832285115,
+   "change3m": -0.0011834319526626968,
    "change1y": 1.6624605678233437,
    "sold3m": 24,
    "sold1y": 178,
@@ -27614,6 +28719,11 @@
      "date": "2026-12-02",
      "price": 8.44,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 8.44,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -27630,8 +28740,8 @@
     "tcgplayer": {
      "printing": "normal",
      "market": 8.44,
-     "low": 3.75,
-     "mid": 6.23
+     "low": 3.51,
+     "mid": 6.36
     },
     "cardmarket": {
      "printing": "normal",
@@ -27759,6 +28869,19 @@
      {
       "date": "2026-12-01",
       "price": 8.44
+     },
+     {
+      "date": "2026-12-02",
+      "price": 8.44,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 8.44
+     },
+     {
+      "date": "2026-12-04",
+      "price": 8.44
      }
     ],
     "historyCardmarket": [
@@ -27880,6 +29003,19 @@
      {
       "date": "2026-12-01",
       "price": 1.71
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.71,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.71
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.71
      }
     ]
    },
@@ -27887,9 +29023,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -0.71,
+     "priceChange7d": 0,
      "priceChange30d": 0.24,
-     "priceChange90d": -8.95,
+     "priceChange90d": -9.83,
      "minPrice1y": 2.9,
      "maxPrice1y": 9.53,
      "minPriceAllTime": 1.78,
@@ -28042,6 +29178,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 8.44
+     },
+     {
+      "date": "2026-12-03",
+      "price": 8.44
+     },
+     {
+      "date": "2026-12-04",
       "price": 8.44
      }
     ]
@@ -28365,6 +29509,11 @@
      "date": "2026-12-02",
      "price": 32.79,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 32.79,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -28382,7 +29531,7 @@
      "printing": "reverse-holofoil",
      "market": 32.79,
      "low": 23.71,
-     "mid": 49
+     "mid": 49.5
     },
     "cardmarket": {
      "printing": "holo",
@@ -28510,6 +29659,19 @@
      {
       "date": "2026-12-01",
       "price": 32.79
+     },
+     {
+      "date": "2026-12-02",
+      "price": 32.79,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 32.79
+     },
+     {
+      "date": "2026-12-04",
+      "price": 32.79
      }
     ],
     "historyCardmarket": [
@@ -28631,6 +29793,19 @@
      {
       "date": "2026-12-01",
       "price": 13.38
+     },
+     {
+      "date": "2026-12-02",
+      "price": 13.38,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 13.38
+     },
+     {
+      "date": "2026-12-04",
+      "price": 13.38
      }
     ]
    },
@@ -28638,7 +29813,7 @@
     "printing": "Reverse Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -5.2,
+     "priceChange7d": -3.05,
      "priceChange30d": -6.82,
      "priceChange90d": 11.23,
      "minPrice1y": 10.72,
@@ -28793,6 +29968,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 32.79
+     },
+     {
+      "date": "2026-12-03",
+      "price": 32.79
+     },
+     {
+      "date": "2026-12-04",
       "price": 32.79
      }
     ]
@@ -29332,6 +30515,11 @@
      "date": "2026-12-02",
      "price": 6.29,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 6.29,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -29470,6 +30658,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 0.24
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.24,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.24
+     },
+     {
+      "date": "2026-12-04",
       "price": 0.24
      }
     ]
@@ -29630,6 +30831,14 @@
      {
       "date": "2026-12-02",
       "price": 6.29
+     },
+     {
+      "date": "2026-12-03",
+      "price": 6.29
+     },
+     {
+      "date": "2026-12-04",
+      "price": 6.29
      }
     ]
    },
@@ -29780,9 +30989,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+1%2F73+Shining+Legends+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 1.01,
-   "change3m": 0.26249999999999996,
-   "change1y": 1.7297297297297298,
+   "price": 1.02,
+   "change3m": 0.27499999999999997,
+   "change1y": 1.7567567567567568,
    "sold3m": 268,
    "sold1y": 1232,
    "history": [
@@ -30070,6 +31279,11 @@
      "date": "2026-12-02",
      "price": 1.01,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 1.02,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -30085,14 +31299,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 1.08,
+     "market": 1.02,
      "low": 0.25,
-     "mid": 0.88
+     "mid": 0.89
     },
     "cardmarket": {
      "printing": "normal",
-     "avg": 0.16,
-     "trend": 0.21,
+     "avg": 0.23,
+     "trend": 0.22,
      "avg30": 0.21
     },
     "since": "2026-11-03",
@@ -30215,6 +31429,19 @@
      {
       "date": "2026-12-01",
       "price": 1.08
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.04,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.01
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.02
      }
     ],
     "historyCardmarket": [
@@ -30336,6 +31563,19 @@
      {
       "date": "2026-12-01",
       "price": 0.21
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.21,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.22
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.22
      }
     ]
    },
@@ -30343,9 +31583,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 4.12,
-     "priceChange30d": 9.78,
-     "priceChange90d": 24.69,
+     "priceChange7d": -4.67,
+     "priceChange30d": 13.33,
+     "priceChange90d": 22.89,
      "minPrice1y": 0.33,
      "maxPrice1y": 1.1,
      "minPriceAllTime": 0.32,
@@ -30498,7 +31738,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 1.01
+      "price": 1.02
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.02
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.02
      }
     ]
    },
@@ -30532,7 +31780,7 @@
    "printing": "Reverse Holofoil",
    "condition": "Near Mint",
    "price": 4.2,
-   "change3m": 0.08808290155440422,
+   "change3m": 0.0579345088161209,
    "change1y": 3.3750000000000004,
    "sold3m": 35,
    "sold1y": 160,
@@ -30821,6 +32069,11 @@
      "date": "2026-12-02",
      "price": 4.2,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4.2,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -30837,11 +32090,11 @@
      "printing": "reverse-holofoil",
      "market": 4.2,
      "low": 2,
-     "mid": 4.22
+     "mid": 4.21
     },
     "cardmarket": {
      "printing": "holo",
-     "avg": 2.73,
+     "avg": 2.39,
      "trend": 2.26,
      "avg30": 2.43
     },
@@ -30965,6 +32218,19 @@
      {
       "date": "2026-12-01",
       "price": 4.2
+     },
+     {
+      "date": "2026-12-02",
+      "price": 4.2,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.2
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.2
      }
     ],
     "historyCardmarket": [
@@ -31086,6 +32352,19 @@
      {
       "date": "2026-12-01",
       "price": 2.26
+     },
+     {
+      "date": "2026-12-02",
+      "price": 2.26,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 2.26
+     },
+     {
+      "date": "2026-12-04",
+      "price": 2.26
      }
     ]
    },
@@ -31095,7 +32374,7 @@
     "stats": {
      "priceChange7d": 0.24,
      "priceChange30d": 0,
-     "priceChange90d": 16.02,
+     "priceChange90d": 13.82,
      "minPrice1y": 0.89,
      "maxPrice1y": 4.22,
      "minPriceAllTime": 0.89,
@@ -31249,6 +32528,14 @@
      {
       "date": "2026-12-02",
       "price": 4.2
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.2
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.2
      }
     ]
    },
@@ -31282,7 +32569,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 5.73,
-   "change3m": 0.757668711656442,
+   "change3m": 0.5361930294906168,
    "change1y": 2.390532544378699,
    "sold3m": 2,
    "sold1y": 17,
@@ -31571,6 +32858,11 @@
      "date": "2026-12-02",
      "price": 5.73,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5.73,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -31709,6 +33001,19 @@
      {
       "date": "2026-12-01",
       "price": 1.48
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.48,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.48
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.48
      }
     ]
    },
@@ -31716,7 +33021,7 @@
     "printing": "Normal - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -23.19,
+     "priceChange7d": -9.19,
      "priceChange30d": -28.11,
      "priceChange90d": 109.89,
      "minPrice1y": 1.69,
@@ -31867,6 +33172,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 5.73
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.73
+     },
+     {
+      "date": "2026-12-04",
       "price": 5.73
      }
     ]
@@ -32188,6 +33501,11 @@
      "date": "2026-12-02",
      "price": 38.5,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 38.5,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -32350,6 +33668,14 @@
      {
       "date": "2026-12-02",
       "price": 38.5
+     },
+     {
+      "date": "2026-12-03",
+      "price": 38.5
+     },
+     {
+      "date": "2026-12-04",
+      "price": 38.5
      }
     ]
    },
@@ -32381,7 +33707,7 @@
    "printing": "Holofoil",
    "condition": "Near Mint",
    "price": 1.1,
-   "change3m": -0.009009009009009016,
+   "change3m": -0.08333333333333323,
    "change1y": 1.0754716981132075,
    "sold3m": 298,
    "sold1y": 1287,
@@ -32670,6 +33996,11 @@
      "date": "2026-12-02",
      "price": 1.1,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 1.1,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -32685,14 +34016,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "holofoil",
-     "market": 1.1,
+     "market": 1.12,
      "low": 0.4,
-     "mid": 1.15
+     "mid": 1.13
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 0.88,
-     "trend": 0.83,
+     "trend": 0.74,
      "avg30": 0.95
     },
     "since": "2026-11-03",
@@ -32815,6 +34146,19 @@
      {
       "date": "2026-12-01",
       "price": 1.1
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.1,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.1
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.12
      }
     ],
     "historyCardmarket": [
@@ -32936,6 +34280,19 @@
      {
       "date": "2026-12-01",
       "price": 0.83
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.78,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.74
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.74
      }
     ]
    },
@@ -32943,10 +34300,10 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -1.79,
-     "priceChange30d": -3.51,
-     "priceChange90d": -8.33,
-     "minPrice1y": 0.48,
+     "priceChange7d": 0,
+     "priceChange30d": -16.03,
+     "priceChange90d": -1.79,
+     "minPrice1y": 0.49,
      "maxPrice1y": 1.43,
      "minPriceAllTime": 0.37,
      "maxPriceAllTime": 1.43
@@ -33098,6 +34455,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 1.12
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.1
+     },
+     {
+      "date": "2026-12-04",
       "price": 1.1
      }
     ]
@@ -33421,6 +34786,11 @@
      "date": "2026-12-02",
      "price": 4.26,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4.26,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -33584,6 +34954,14 @@
      {
       "date": "2026-12-02",
       "price": 4.26
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.26
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.26
      }
     ]
    },
@@ -33614,9 +34992,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+002%2F024+Great+Detective+Pikachu+Holo+Japanese+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 4.38,
-   "change3m": 0.15873015873015875,
-   "change1y": 0.8638297872340425,
+   "price": 4.42,
+   "change3m": 0.16931216931216936,
+   "change1y": 0.8808510638297872,
    "sold3m": 8,
    "sold1y": 39,
    "history": [
@@ -33904,6 +35282,11 @@
      "date": "2026-12-02",
      "price": 4.38,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4.42,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -33916,13 +35299,13 @@
     "printing": "Holofoil - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 2.82,
-     "priceChange30d": 11.17,
-     "priceChange90d": 15.57,
+     "priceChange7d": 3.76,
+     "priceChange30d": 7.54,
+     "priceChange90d": 16.62,
      "minPrice1y": 2.35,
-     "maxPrice1y": 4.38,
+     "maxPrice1y": 4.42,
      "minPriceAllTime": 2.21,
-     "maxPriceAllTime": 4.38
+     "maxPriceAllTime": 4.42
     },
     "history": [
      {
@@ -34068,6 +35451,14 @@
      {
       "date": "2026-12-02",
       "price": 4.38
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.42
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.42
      }
     ]
    },
@@ -34098,9 +35489,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+SM198+Sun+%26+Moon+Promos+Movie+Stamp+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 20.56,
-   "change3m": -0.00867888138862101,
-   "change1y": 0.6500802568218297,
+   "price": 20.69,
+   "change3m": -0.00048309178743951745,
+   "change1y": 0.6605136436597111,
    "sold3m": 15,
    "sold1y": 94,
    "history": [
@@ -34388,6 +35779,11 @@
      "date": "2026-12-02",
      "price": 20.56,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 20.69,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -34402,9 +35798,9 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0.88,
-     "priceChange30d": -1.81,
-     "priceChange90d": -1.3,
+     "priceChange7d": 1.52,
+     "priceChange30d": -1.19,
+     "priceChange90d": -0.67,
      "minPrice1y": 11.98,
      "maxPrice1y": 21.45,
      "minPriceAllTime": 6.14,
@@ -34558,6 +35954,14 @@
      {
       "date": "2026-12-02",
       "price": 20.56
+     },
+     {
+      "date": "2026-12-03",
+      "price": 20.69
+     },
+     {
+      "date": "2026-12-04",
+      "price": 20.69
      }
     ]
    },
@@ -34589,7 +35993,7 @@
    "printing": "Holofoil",
    "condition": "Near Mint",
    "price": 23.7,
-   "change3m": 0.38434579439252325,
+   "change3m": 0.26399999999999996,
    "change1y": 3.759036144578313,
    "sold3m": 18,
    "sold1y": 136,
@@ -34878,6 +36282,11 @@
      "date": "2026-12-02",
      "price": 23.7,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 23.7,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -34893,9 +36302,9 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "holofoil",
-     "market": 23.94,
-     "low": 16.08,
-     "mid": 25.05
+     "market": 23.7,
+     "low": 19,
+     "mid": 26.02
     },
     "cardmarket": {
      "printing": "normal",
@@ -35023,6 +36432,19 @@
      {
       "date": "2026-12-01",
       "price": 23.94
+     },
+     {
+      "date": "2026-12-02",
+      "price": 23.82,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 23.7
+     },
+     {
+      "date": "2026-12-04",
+      "price": 23.7
      }
     ],
     "historyCardmarket": [
@@ -35144,6 +36566,19 @@
      {
       "date": "2026-12-01",
       "price": 15.53
+     },
+     {
+      "date": "2026-12-02",
+      "price": 15.53,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 15.53
+     },
+     {
+      "date": "2026-12-04",
+      "price": 15.53
      }
     ]
    },
@@ -35151,7 +36586,7 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 1.28,
+     "priceChange7d": -2.55,
      "priceChange30d": 5.95,
      "priceChange90d": 32.77,
      "minPrice1y": 4.84,
@@ -35307,6 +36742,14 @@
      {
       "date": "2026-12-02",
       "price": 23.7
+     },
+     {
+      "date": "2026-12-03",
+      "price": 23.7
+     },
+     {
+      "date": "2026-12-04",
+      "price": 23.7
      }
     ]
    },
@@ -35339,9 +36782,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F025+McDonald%27s+Collection+2021+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 1.12,
-   "change3m": -0.10399999999999991,
-   "change1y": 0.8360655737704921,
+   "price": 1.1,
+   "change3m": -0.02654867256637151,
+   "change1y": 0.8032786885245904,
    "sold3m": 282,
    "sold1y": 1328,
    "history": [
@@ -35629,6 +37072,11 @@
      "date": "2026-12-02",
      "price": 1.12,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 1.1,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -35646,7 +37094,7 @@
     "cardmarket": {
      "printing": "normal",
      "avg": 0.62,
-     "trend": 0.48,
+     "trend": 0.46,
      "avg30": 0.59
     },
     "since": "2026-11-03",
@@ -35770,6 +37218,19 @@
      {
       "date": "2026-12-01",
       "price": 0.48
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.47,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.46
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.46
      }
     ]
    },
@@ -35777,9 +37238,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0,
-     "priceChange30d": 0,
-     "priceChange90d": -11.11,
+     "priceChange7d": 0.92,
+     "priceChange30d": 2.8,
+     "priceChange90d": -14.73,
      "minPrice1y": 0.45,
      "maxPrice1y": 1.48,
      "minPriceAllTime": 0.43,
@@ -35932,7 +37393,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 1.12
+      "price": 1.1
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.1
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.1
      }
     ]
    },
@@ -35965,9 +37434,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F025+McDonald%27s+Collection+2021+Holofoil+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 6.32,
-   "change3m": -0.20302648171500623,
-   "change1y": 1.051948051948052,
+   "price": 6.58,
+   "change3m": -0.0337738619676945,
+   "change1y": 1.1363636363636362,
    "sold3m": 141,
    "sold1y": 580,
    "history": [
@@ -36255,6 +37724,11 @@
      "date": "2026-12-02",
      "price": 6.32,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 6.58,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -36396,6 +37870,19 @@
      {
       "date": "2026-12-01",
       "price": 7.4
+     },
+     {
+      "date": "2026-12-02",
+      "price": 7.4,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 7.4
+     },
+     {
+      "date": "2026-12-04",
+      "price": 7.4
      }
     ]
    },
@@ -36403,9 +37890,9 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0.96,
-     "priceChange30d": -5.81,
-     "priceChange90d": -19.59,
+     "priceChange7d": 3.46,
+     "priceChange30d": -1.05,
+     "priceChange90d": -19.07,
      "minPrice1y": 3.03,
      "maxPrice1y": 8.25,
      "minPriceAllTime": 2.71,
@@ -36559,6 +38046,14 @@
      {
       "date": "2026-12-02",
       "price": 6.32
+     },
+     {
+      "date": "2026-12-03",
+      "price": 6.58
+     },
+     {
+      "date": "2026-12-04",
+      "price": 6.58
      }
     ]
    },
@@ -36592,7 +38087,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 0.28,
-   "change3m": 0.07692307692307698,
+   "change3m": 0.03703703703703707,
    "change1y": -0.19999999999999987,
    "sold3m": 17,
    "sold1y": 103,
@@ -36881,6 +38376,11 @@
      "date": "2026-12-02",
      "price": 0.28,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.28,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -37045,6 +38545,14 @@
      {
       "date": "2026-12-02",
       "price": 0.28
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.28
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.28
      }
     ]
    },
@@ -37076,7 +38584,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 2.29,
-   "change3m": -0.09842519685039369,
+   "change3m": -0.08032128514056232,
    "change1y": -0.10894941634241238,
    "sold3m": 31,
    "sold1y": 180,
@@ -37365,6 +38873,11 @@
      "date": "2026-12-02",
      "price": 2.29,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 2.29,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -37379,7 +38892,7 @@
     "stats": {
      "priceChange7d": 0.88,
      "priceChange30d": 0.88,
-     "priceChange90d": -10.89,
+     "priceChange90d": -9.13,
      "minPrice1y": 2.19,
      "maxPrice1y": 2.58,
      "minPriceAllTime": 2.19,
@@ -37529,6 +39042,14 @@
      {
       "date": "2026-12-02",
       "price": 2.29
+     },
+     {
+      "date": "2026-12-03",
+      "price": 2.29
+     },
+     {
+      "date": "2026-12-04",
+      "price": 2.29
      }
     ]
    },
@@ -37560,7 +39081,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 0.3,
-   "change3m": 0.15384615384615377,
+   "change3m": 0.0,
    "change1y": 0.6666666666666666,
    "sold3m": 1863,
    "sold1y": 5918,
@@ -37849,6 +39370,11 @@
      "date": "2026-12-02",
      "price": 0.3,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.3,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -37864,9 +39390,9 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 0.24,
+     "market": 0.31,
      "low": 0.08,
-     "mid": 0.27
+     "mid": 0.3
     },
     "cardmarket": {
      "printing": "normal",
@@ -37994,6 +39520,19 @@
      {
       "date": "2026-12-01",
       "price": 0.24
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.27,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.3
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.31
      }
     ],
     "historyCardmarket": [
@@ -38115,6 +39654,19 @@
      {
       "date": "2026-12-01",
       "price": 0.1
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.1,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.1
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.1
      }
     ]
    },
@@ -38122,9 +39674,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 7.14,
-     "priceChange30d": 7.14,
-     "priceChange90d": -3.23,
+     "priceChange7d": -6.25,
+     "priceChange30d": 0,
+     "priceChange90d": 15.38,
      "minPrice1y": 0.14,
      "maxPrice1y": 0.38,
      "minPriceAllTime": 0.09,
@@ -38277,6 +39829,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 0.31
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.3
+     },
+     {
+      "date": "2026-12-04",
       "price": 0.3
      }
     ]
@@ -38310,9 +39870,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F078+Pok%C3%A9mon+GO+Reverse+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Reverse Holofoil",
    "condition": "Near Mint",
-   "price": 0.72,
-   "change3m": 0.1428571428571428,
-   "change1y": 1.4,
+   "price": 0.76,
+   "change3m": 0.13432835820895517,
+   "change1y": 1.5333333333333334,
    "sold3m": 240,
    "sold1y": 1038,
    "history": [
@@ -38600,6 +40160,11 @@
      "date": "2026-12-02",
      "price": 0.72,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.76,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -38615,14 +40180,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "reverse-holofoil",
-     "market": 0.73,
-     "low": 0.2,
-     "mid": 0.71
+     "market": 0.72,
+     "low": 0.18,
+     "mid": 0.72
     },
     "cardmarket": {
      "printing": "holo",
      "avg": 0.51,
-     "trend": 0.56,
+     "trend": 0.54,
      "avg30": 0.5
     },
     "since": "2026-11-03",
@@ -38745,6 +40310,19 @@
      {
       "date": "2026-12-01",
       "price": 0.73
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.72,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.72
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.72
      }
     ],
     "historyCardmarket": [
@@ -38866,6 +40444,19 @@
      {
       "date": "2026-12-01",
       "price": 0.56
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.55,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.54
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.54
      }
     ]
    },
@@ -38873,9 +40464,9 @@
     "printing": "Reverse Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 12.5,
-     "priceChange30d": -7.69,
-     "priceChange90d": 9.09,
+     "priceChange7d": 15.15,
+     "priceChange30d": -8.43,
+     "priceChange90d": 22.58,
      "minPrice1y": 0.23,
      "maxPrice1y": 0.84,
      "minPriceAllTime": 0.22,
@@ -39029,6 +40620,14 @@
      {
       "date": "2026-12-02",
       "price": 0.72
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.76
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.76
      }
     ]
    },
@@ -39061,9 +40660,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+SWSH231+Sword+%26+Shield+Promos+Cosmos+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 11.54,
-   "change3m": -0.047854785478547865,
-   "change1y": 1.3941908713692943,
+   "price": 11.59,
+   "change3m": -0.024410774410774487,
+   "change1y": 1.404564315352697,
    "sold3m": 104,
    "sold1y": 518,
    "history": [
@@ -39351,6 +40950,11 @@
      "date": "2026-12-02",
      "price": 11.54,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 11.59,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -39366,9 +40970,9 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "holofoil",
-     "market": 11.54,
-     "low": 9.47,
-     "mid": 12.07
+     "market": 11.59,
+     "low": 9.49,
+     "mid": 12.12
     },
     "cardmarket": {
      "printing": "normal",
@@ -39496,6 +41100,19 @@
      {
       "date": "2026-12-01",
       "price": 11.54
+     },
+     {
+      "date": "2026-12-02",
+      "price": 11.54,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 11.54
+     },
+     {
+      "date": "2026-12-04",
+      "price": 11.59
      }
     ],
     "historyCardmarket": [
@@ -39617,6 +41234,19 @@
      {
       "date": "2026-12-01",
       "price": 6.42
+     },
+     {
+      "date": "2026-12-02",
+      "price": 6.42,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 6.42
+     },
+     {
+      "date": "2026-12-04",
+      "price": 6.42
      }
     ]
    },
@@ -39624,10 +41254,10 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 2.85,
-     "priceChange30d": 5.39,
-     "priceChange90d": -4.71,
-     "minPrice1y": 4.53,
+     "priceChange7d": 1.05,
+     "priceChange30d": 4.04,
+     "priceChange90d": -3.74,
+     "minPrice1y": 4.58,
      "maxPrice1y": 12.66,
      "minPriceAllTime": 3.24,
      "maxPriceAllTime": 12.66
@@ -39779,7 +41409,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 11.54
+      "price": 11.59
+     },
+     {
+      "date": "2026-12-03",
+      "price": 11.59
+     },
+     {
+      "date": "2026-12-04",
+      "price": 11.59
      }
     ]
    },
@@ -39836,7 +41474,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 30.14,
-   "change3m": 0.005672339005672396,
+   "change3m": -0.03428388337071452,
    "change1y": 2.10082304526749,
    "sold3m": 4,
    "sold1y": 14,
@@ -40125,6 +41763,11 @@
      "date": "2026-12-02",
      "price": 30.14,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 30.14,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -40287,6 +41930,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 30.14
+     },
+     {
+      "date": "2026-12-03",
+      "price": 30.14
+     },
+     {
+      "date": "2026-12-04",
       "price": 30.14
      }
     ]
@@ -40608,6 +42259,11 @@
      "date": "2026-12-02",
      "price": 74.33,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 74.33,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -40623,7 +42279,7 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 74.84,
+     "market": 74.33,
      "low": 48,
      "mid": 78.83
     },
@@ -40753,6 +42409,19 @@
      {
       "date": "2026-12-01",
       "price": 74.84
+     },
+     {
+      "date": "2026-12-02",
+      "price": 74.59,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 74.33
+     },
+     {
+      "date": "2026-12-04",
+      "price": 74.33
      }
     ],
     "historyCardmarket": [
@@ -40874,6 +42543,19 @@
      {
       "date": "2026-12-01",
       "price": 143.79
+     },
+     {
+      "date": "2026-12-02",
+      "price": 143.79,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 143.79
+     },
+     {
+      "date": "2026-12-04",
+      "price": 143.79
      }
     ]
    },
@@ -40881,9 +42563,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -7.32,
-     "priceChange30d": -4.86,
-     "priceChange90d": 3.31,
+     "priceChange7d": -5.12,
+     "priceChange30d": -4.61,
+     "priceChange90d": -1.46,
      "minPrice1y": 34.44,
      "maxPrice1y": 82.35,
      "minPriceAllTime": 23.64,
@@ -41036,6 +42718,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 74.33
+     },
+     {
+      "date": "2026-12-03",
+      "price": 74.33
+     },
+     {
+      "date": "2026-12-04",
       "price": 74.33
      }
     ]
@@ -41405,6 +43095,11 @@
      "date": "2026-12-02",
      "price": 3.68,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 3.68,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -41543,6 +43238,19 @@
      {
       "date": "2026-12-01",
       "price": 3.6
+     },
+     {
+      "date": "2026-12-02",
+      "price": 3.6,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 3.6
+     },
+     {
+      "date": "2026-12-04",
+      "price": 3.6
      }
     ]
    },
@@ -41550,7 +43258,7 @@
     "printing": "Holofoil - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0,
+     "priceChange7d": -0.27,
      "priceChange30d": 0.82,
      "priceChange90d": 3.95,
      "minPrice1y": 3.17,
@@ -41702,6 +43410,14 @@
      {
       "date": "2026-12-02",
       "price": 3.68
+     },
+     {
+      "date": "2026-12-03",
+      "price": 3.68
+     },
+     {
+      "date": "2026-12-04",
+      "price": 3.68
      }
     ]
    },
@@ -41732,9 +43448,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F165+Pok%C3%A9mon+Card+151+Master+Ball+Holo+Japanese+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 43.94,
-   "change3m": 0.017836460504980216,
-   "change1y": 0.7568972411035584,
+   "price": 44.15,
+   "change3m": 0.023886827458256057,
+   "change1y": 0.765293882447021,
    "sold3m": 10,
    "sold1y": 72,
    "history": [
@@ -42022,6 +43738,11 @@
      "date": "2026-12-02",
      "price": 43.94,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 44.15,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -42033,9 +43754,9 @@
     "printing": "Holofoil - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0,
-     "priceChange30d": -0.18,
-     "priceChange90d": 1.78,
+     "priceChange7d": 1.03,
+     "priceChange30d": 0.3,
+     "priceChange90d": 2.27,
      "minPrice1y": 23.34,
      "maxPrice1y": 44.19,
      "minPriceAllTime": 23.34,
@@ -42185,6 +43906,14 @@
      {
       "date": "2026-12-02",
       "price": 43.94
+     },
+     {
+      "date": "2026-12-03",
+      "price": 44.15
+     },
+     {
+      "date": "2026-12-04",
+      "price": 44.15
      }
     ]
    },
@@ -42216,7 +43945,7 @@
    "printing": "Holofoil",
    "condition": "Near Mint",
    "price": 1.93,
-   "change3m": 0.02659574468085109,
+   "change3m": -0.005154639175257737,
    "change1y": 0.4087591240875911,
    "sold3m": 37,
    "sold1y": 208,
@@ -42505,6 +44234,11 @@
      "date": "2026-12-02",
      "price": 1.93,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 1.93,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -42667,6 +44401,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 1.93
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.93
+     },
+     {
+      "date": "2026-12-04",
       "price": 1.93
      }
     ]
@@ -42988,6 +44730,11 @@
      "date": "2026-12-02",
      "price": 0.21,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.21,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -43126,6 +44873,19 @@
      },
      {
       "date": "2026-12-01",
+      "price": 0.08
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.08,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.08
+     },
+     {
+      "date": "2026-12-04",
       "price": 0.08
      }
     ]
@@ -43286,6 +45046,14 @@
      {
       "date": "2026-12-02",
       "price": 0.21
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.21
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.21
      }
     ]
    },
@@ -43316,9 +45084,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+166%2F165+Pok%C3%A9mon+Card+151+Holo+Japanese+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 15.66,
-   "change3m": -0.2456647398843931,
-   "change1y": 0.33960650128314807,
+   "price": 15.63,
+   "change3m": -0.19099378881987575,
+   "change1y": 0.3370402053036785,
    "sold3m": 224,
    "sold1y": 1346,
    "history": [
@@ -43606,6 +45374,11 @@
      "date": "2026-12-02",
      "price": 15.66,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 15.63,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -43623,7 +45396,7 @@
     "cardmarket": {
      "printing": "normal",
      "avg": 19.17,
-     "trend": 15.3,
+     "trend": 15.2,
      "avg30": 17.91
     },
     "since": "2026-11-03",
@@ -43747,6 +45520,19 @@
      {
       "date": "2026-12-01",
       "price": 15.3
+     },
+     {
+      "date": "2026-12-02",
+      "price": 15.25,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 15.2
+     },
+     {
+      "date": "2026-12-04",
+      "price": 15.2
      }
     ]
    },
@@ -43754,9 +45540,9 @@
     "printing": "Holofoil - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 3.71,
-     "priceChange30d": -10.62,
-     "priceChange90d": -23.16,
+     "priceChange7d": 4.97,
+     "priceChange30d": -6.91,
+     "priceChange90d": -24.78,
      "minPrice1y": 11.41,
      "maxPrice1y": 24.67,
      "minPriceAllTime": 9.52,
@@ -43905,7 +45691,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 15.66
+      "price": 15.63
+     },
+     {
+      "date": "2026-12-03",
+      "price": 15.63
+     },
+     {
+      "date": "2026-12-04",
+      "price": 15.63
      }
     ]
    },
@@ -43936,9 +45730,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F165+151+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 0.2,
-   "change3m": -0.25925925925925924,
-   "change1y": 0.5384615384615385,
+   "price": 0.25,
+   "change3m": 0.041666666666666706,
+   "change1y": 0.923076923076923,
    "sold3m": 2408,
    "sold1y": 10563,
    "history": [
@@ -44226,6 +46020,11 @@
      "date": "2026-12-02",
      "price": 0.2,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.25,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -44241,7 +46040,7 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 0.21,
+     "market": 0.2,
      "low": 0.01,
      "mid": 0.25
     },
@@ -44371,6 +46170,19 @@
      {
       "date": "2026-12-01",
       "price": 0.21
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.21,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.2
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.2
      }
     ],
     "historyCardmarket": [
@@ -44492,6 +46304,19 @@
      {
       "date": "2026-12-01",
       "price": 0.19
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.19,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.19
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.19
      }
     ]
    },
@@ -44499,9 +46324,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -20,
-     "priceChange30d": -4.76,
-     "priceChange90d": -20,
+     "priceChange7d": -7.41,
+     "priceChange30d": 8.7,
+     "priceChange90d": 8.7,
      "minPrice1y": 0.08,
      "maxPrice1y": 0.35,
      "minPriceAllTime": 0.06,
@@ -44655,6 +46480,14 @@
      {
       "date": "2026-12-02",
       "price": 0.2
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.25
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.25
      }
     ]
    },
@@ -44687,9 +46520,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F165+151+Reverse+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Reverse Holofoil",
    "condition": "Near Mint",
-   "price": 0.35,
-   "change3m": 0.029411764705882214,
-   "change1y": 0.5217391304347825,
+   "price": 0.39,
+   "change3m": -0.13333333333333333,
+   "change1y": 0.6956521739130435,
    "sold3m": 2120,
    "sold1y": 9741,
    "history": [
@@ -44977,6 +46810,11 @@
      "date": "2026-12-02",
      "price": 0.35,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.39,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -44992,14 +46830,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "reverse-holofoil",
-     "market": 0.33,
-     "low": 0.07,
-     "mid": 0.35
+     "market": 0.38,
+     "low": 0.01,
+     "mid": 0.37
     },
     "cardmarket": {
      "printing": "holo",
      "avg": 0.39,
-     "trend": 0.4,
+     "trend": 0.41,
      "avg30": 0.37
     },
     "since": "2026-11-03",
@@ -45122,6 +46960,19 @@
      {
       "date": "2026-12-01",
       "price": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.34,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.35
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.38
      }
     ],
     "historyCardmarket": [
@@ -45243,6 +47094,19 @@
      {
       "date": "2026-12-01",
       "price": 0.4
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.41,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.41
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.41
      }
     ]
    },
@@ -45250,9 +47114,9 @@
     "printing": "Reverse Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 2.94,
-     "priceChange30d": -5.41,
-     "priceChange90d": 0,
+     "priceChange7d": 25.81,
+     "priceChange30d": 8.33,
+     "priceChange90d": 18.18,
      "minPrice1y": 0.17,
      "maxPrice1y": 0.68,
      "minPriceAllTime": 0.14,
@@ -45405,7 +47269,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 0.35
+      "price": 0.38
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.39
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.39
      }
     ]
    },
@@ -45570,9 +47442,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F165+151+Expansion+Stamp+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Reverse Holofoil",
    "condition": "Near Mint",
-   "price": 35.95,
-   "change3m": -0.18921966621560668,
-   "change1y": 0.007002801120448179,
+   "price": 35.85,
+   "change3m": -0.19816595839856854,
+   "change1y": 0.0042016806722688675,
    "sold3m": 49,
    "sold1y": 351,
    "history": [
@@ -45860,6 +47732,11 @@
      "date": "2026-12-02",
      "price": 35.95,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 35.85,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -45873,9 +47750,9 @@
     "printing": "Reverse Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -4.77,
-     "priceChange30d": -10.17,
-     "priceChange90d": -17.88,
+     "priceChange7d": -3.4,
+     "priceChange30d": -10.4,
+     "priceChange90d": -18.58,
      "minPrice1y": 33.47,
      "maxPrice1y": 61.29,
      "minPriceAllTime": 24.88,
@@ -46029,6 +47906,14 @@
      {
       "date": "2026-12-02",
       "price": 35.95
+     },
+     {
+      "date": "2026-12-03",
+      "price": 35.85
+     },
+     {
+      "date": "2026-12-04",
+      "price": 35.85
      }
     ]
    },
@@ -46059,9 +47944,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+166%2F165+151+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 52.88,
-   "change3m": -0.35164296223639036,
-   "change1y": 0.25397201802229075,
+   "price": 53.95,
+   "change3m": -0.31300140073857124,
+   "change1y": 0.2793455062840882,
    "sold3m": 407,
    "sold1y": 2333,
    "history": [
@@ -46349,6 +48234,11 @@
      "date": "2026-12-02",
      "price": 52.88,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 53.95,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -46364,14 +48254,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "holofoil",
-     "market": 52.71,
-     "low": 46.13,
-     "mid": 62.39
+     "market": 55.22,
+     "low": 45.97,
+     "mid": 64.36
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 63.35,
-     "trend": 56.25,
+     "trend": 59.31,
      "avg30": 59.31
     },
     "since": "2026-11-03",
@@ -46494,6 +48384,19 @@
      {
       "date": "2026-12-01",
       "price": 52.71
+     },
+     {
+      "date": "2026-12-02",
+      "price": 53.36,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 54.0
+     },
+     {
+      "date": "2026-12-04",
+      "price": 55.22
      }
     ],
     "historyCardmarket": [
@@ -46615,6 +48518,19 @@
      {
       "date": "2026-12-01",
       "price": 56.25
+     },
+     {
+      "date": "2026-12-02",
+      "price": 57.78,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 59.31
+     },
+     {
+      "date": "2026-12-04",
+      "price": 59.31
      }
     ]
    },
@@ -46622,10 +48538,10 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 3.06,
-     "priceChange30d": -3.96,
-     "priceChange90d": -34.29,
-     "minPrice1y": 35.68,
+     "priceChange7d": 5.25,
+     "priceChange30d": 0.73,
+     "priceChange90d": -32.43,
+     "minPrice1y": 36.72,
      "maxPrice1y": 104.57,
      "minPriceAllTime": 29.63,
      "maxPriceAllTime": 104.57
@@ -46777,7 +48693,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 52.88
+      "price": 53.59
+     },
+     {
+      "date": "2026-12-03",
+      "price": 53.95
+     },
+     {
+      "date": "2026-12-04",
+      "price": 53.95
      }
     ]
    },
@@ -46810,9 +48734,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+SVP046+Scarlet+%26+Violet+Promos+Cosmos+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 1.43,
-   "change3m": -0.3440366972477065,
-   "change1y": 1.134328358208955,
+   "price": 1.42,
+   "change3m": -0.3004926108374384,
+   "change1y": 1.1194029850746265,
    "sold3m": 1859,
    "sold1y": 10453,
    "history": [
@@ -47100,6 +49024,11 @@
      "date": "2026-12-02",
      "price": 1.43,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 1.42,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -47115,14 +49044,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "holofoil",
-     "market": 1.67,
+     "market": 1.36,
      "low": 0.38,
-     "mid": 2
+     "mid": 1.86
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 1.17,
-     "trend": 1.31,
+     "trend": 1.28,
      "avg30": 1.22
     },
     "since": "2026-11-03",
@@ -47224,6 +49153,19 @@
      {
       "date": "2026-12-01",
       "price": 1.67
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.54,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.42
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.36
      }
     ],
     "historyCardmarket": [
@@ -47345,6 +49287,19 @@
      {
       "date": "2026-12-01",
       "price": 1.31
+     },
+     {
+      "date": "2026-12-02",
+      "price": 1.29,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.28
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.28
      }
     ]
    },
@@ -47352,9 +49307,9 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -25.52,
-     "priceChange30d": -8.92,
-     "priceChange90d": -20.99,
+     "priceChange7d": -26.42,
+     "priceChange30d": -7.19,
+     "priceChange90d": -30.39,
      "minPrice1y": 0.53,
      "maxPrice1y": 2.5,
      "minPriceAllTime": 0.32,
@@ -47507,7 +49462,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 1.43
+      "price": 1.38
+     },
+     {
+      "date": "2026-12-03",
+      "price": 1.42
+     },
+     {
+      "date": "2026-12-04",
+      "price": 1.42
      }
     ]
    },
@@ -47853,6 +49816,11 @@
      "date": "2026-12-02",
      "price": 24.43,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 24.43,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -47993,6 +49961,19 @@
      {
       "date": "2026-12-01",
       "price": 5.48
+     },
+     {
+      "date": "2026-12-02",
+      "price": 5.48,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.48
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.48
      }
     ]
    },
@@ -48000,8 +49981,8 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -1.09,
-     "priceChange30d": 14.48,
+     "priceChange7d": 0,
+     "priceChange30d": 12.17,
      "priceChange90d": 21.6,
      "minPrice1y": 8.64,
      "maxPrice1y": 26.16,
@@ -48156,6 +50137,14 @@
      {
       "date": "2026-12-02",
       "price": 24.43
+     },
+     {
+      "date": "2026-12-03",
+      "price": 24.43
+     },
+     {
+      "date": "2026-12-04",
+      "price": 24.43
      }
     ]
    },
@@ -48188,9 +50177,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+3+My+First+Battle%3A+Bulbasaur+Deck+Bulbasaur+Deck+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 18.01,
-   "change3m": 0.12915360501567413,
-   "change1y": 0.9922566371681419,
+   "price": 18.05,
+   "change3m": 0.12531172069825447,
+   "change1y": 0.9966814159292038,
    "sold3m": 32,
    "sold1y": 182,
    "history": [
@@ -48478,6 +50467,11 @@
      "date": "2026-12-02",
      "price": 18.01,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 18.05,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -48490,13 +50484,13 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0.56,
-     "priceChange30d": 6.13,
-     "priceChange90d": 12.21,
+     "priceChange7d": 0.78,
+     "priceChange30d": 5.93,
+     "priceChange90d": 12.46,
      "minPrice1y": 8.77,
-     "maxPrice1y": 18.01,
+     "maxPrice1y": 18.05,
      "minPriceAllTime": 4.44,
-     "maxPriceAllTime": 18.01
+     "maxPriceAllTime": 18.05
     },
     "history": [
      {
@@ -48646,6 +50640,14 @@
      {
       "date": "2026-12-02",
       "price": 18.01
+     },
+     {
+      "date": "2026-12-03",
+      "price": 18.05
+     },
+     {
+      "date": "2026-12-04",
+      "price": 18.05
      }
     ]
    },
@@ -48966,6 +50968,11 @@
      "date": "2026-12-02",
      "price": 4.07,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4.07,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -48977,9 +50984,9 @@
     "printing": "Normal - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0,
+     "priceChange7d": 0.49,
      "priceChange30d": 0,
-     "priceChange90d": -2.63,
+     "priceChange90d": -3.78,
      "minPrice1y": 0.23,
      "maxPrice1y": 4.23,
      "minPriceAllTime": 0.23,
@@ -49129,6 +51136,14 @@
      {
       "date": "2026-12-02",
       "price": 4.07
+     },
+     {
+      "date": "2026-12-03",
+      "price": 4.07
+     },
+     {
+      "date": "2026-12-04",
+      "price": 4.07
      }
     ]
    },
@@ -49159,9 +51174,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+050%2F049+Venusaur%2C+Charizard+%26+Blastoise+Special+Deck+Set+ex+Japanese+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 92.7,
-   "change3m": -0.021429325451282604,
-   "change1y": 1.003457964123622,
+   "price": 88.77,
+   "change3m": -0.07972216462782498,
+   "change1y": 0.9185217203371513,
    "sold3m": 10,
    "sold1y": 57,
    "history": [
@@ -49449,6 +51464,11 @@
      "date": "2026-12-02",
      "price": 92.7,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 88.77,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -49460,9 +51480,9 @@
     "printing": "Normal - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -2.65,
-     "priceChange30d": -4.14,
-     "priceChange90d": -0.8,
+     "priceChange7d": -6.26,
+     "priceChange30d": -8.2,
+     "priceChange90d": -5.49,
      "minPrice1y": 46.26,
      "maxPrice1y": 98.32,
      "minPriceAllTime": 42.12,
@@ -49611,7 +51631,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 92.7
+      "price": 92.27
+     },
+     {
+      "date": "2026-12-03",
+      "price": 88.77
+     },
+     {
+      "date": "2026-12-04",
+      "price": 88.77
      }
     ]
    },
@@ -49823,7 +51851,7 @@
    "printing": "Holofoil",
    "condition": "Near Mint",
    "price": 25.5,
-   "change3m": 0.29837067209775964,
+   "change3m": 0.15176151761517612,
    "change1y": 1.6020408163265305,
    "sold3m": 13,
    "sold1y": 90,
@@ -50112,6 +52140,11 @@
      "date": "2026-12-02",
      "price": 25.5,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 25.5,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -50274,6 +52307,14 @@
      },
      {
       "date": "2026-12-02",
+      "price": 25.5
+     },
+     {
+      "date": "2026-12-03",
+      "price": 25.5
+     },
+     {
+      "date": "2026-12-04",
       "price": 25.5
      }
     ]
@@ -50518,9 +52559,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+143%2F142+Stellar+Crown+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 77.85,
-   "change3m": -0.21892244406541594,
-   "change1y": 0.3593504452592979,
+   "price": 78.17,
+   "change3m": -0.18792852690629547,
+   "change1y": 0.36493801292125017,
    "sold3m": 243,
    "sold1y": 1417,
    "history": [
@@ -50808,6 +52849,11 @@
      "date": "2026-12-02",
      "price": 77.85,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 78.17,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -50823,14 +52869,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "holofoil",
-     "market": 75.81,
-     "low": 74.52,
-     "mid": 90
+     "market": 76.02,
+     "low": 74.46,
+     "mid": 89.25
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 66.27,
-     "trend": 66.79,
+     "trend": 66.39,
      "avg30": 67.26
     },
     "since": "2026-11-03",
@@ -50953,6 +52999,19 @@
      {
       "date": "2026-12-01",
       "price": 75.81
+     },
+     {
+      "date": "2026-12-02",
+      "price": 75.94,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 76.08
+     },
+     {
+      "date": "2026-12-04",
+      "price": 76.02
      }
     ],
     "historyCardmarket": [
@@ -51074,6 +53133,19 @@
      {
       "date": "2026-12-01",
       "price": 66.79
+     },
+     {
+      "date": "2026-12-02",
+      "price": 66.59,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 66.39
+     },
+     {
+      "date": "2026-12-04",
+      "price": 66.39
      }
     ]
    },
@@ -51081,9 +53153,9 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -1.22,
-     "priceChange30d": -12.23,
-     "priceChange90d": -25.21,
+     "priceChange7d": -0.53,
+     "priceChange30d": -11.42,
+     "priceChange90d": -25.28,
      "minPrice1y": 54.02,
      "maxPrice1y": 139.81,
      "minPriceAllTime": 42.63,
@@ -51236,7 +53308,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 77.85
+      "price": 77.78
+     },
+     {
+      "date": "2026-12-03",
+      "price": 78.17
+     },
+     {
+      "date": "2026-12-04",
+      "price": 78.17
      }
     ]
    },
@@ -51624,7 +53704,7 @@
    "printing": "Normal",
    "condition": "Near Mint",
    "price": 0.13,
-   "change3m": -0.23529411764705885,
+   "change3m": -0.1875,
    "change1y": -0.13333333333333328,
    "sold3m": 65,
    "sold1y": 423,
@@ -51913,6 +53993,11 @@
      "date": "2026-12-02",
      "price": 0.13,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.13,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -51928,7 +54013,7 @@
     "cardmarket": {
      "printing": "normal",
      "avg": 0.03,
-     "trend": 0.03,
+     "trend": 0.04,
      "avg30": 0.04
     },
     "since": "2026-11-03",
@@ -52052,6 +54137,19 @@
      {
       "date": "2026-12-01",
       "price": 0.03
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.04,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.04
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.04
      }
     ]
    },
@@ -52060,7 +54158,7 @@
     "condition": "Near Mint",
     "stats": {
      "priceChange7d": 0,
-     "priceChange30d": -18.75,
+     "priceChange30d": -13.33,
      "priceChange90d": -27.78,
      "minPrice1y": 0.12,
      "maxPrice1y": 0.2,
@@ -52211,6 +54309,14 @@
      {
       "date": "2026-12-02",
       "price": 0.13
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.13
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.13
      }
     ]
    },
@@ -52241,9 +54347,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+064%2F063+Mega+Brave+Holo+Japanese+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 5.46,
-   "change3m": -0.42707240293809023,
-   "change1y": -0.3599062133645955,
+   "price": 5.55,
+   "change3m": -0.42724458204334365,
+   "change1y": -0.3493552168815943,
    "sold3m": 451,
    "sold1y": 1985,
    "history": [
@@ -52531,6 +54637,11 @@
      "date": "2026-12-02",
      "price": 5.46,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5.55,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -52548,7 +54659,7 @@
     "cardmarket": {
      "printing": "normal",
      "avg": 6.67,
-     "trend": 7.38,
+     "trend": 7.21,
      "avg30": 6.84
     },
     "since": "2026-11-03",
@@ -52672,6 +54783,19 @@
      {
       "date": "2026-12-01",
       "price": 7.38
+     },
+     {
+      "date": "2026-12-02",
+      "price": 7.29,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 7.21
+     },
+     {
+      "date": "2026-12-04",
+      "price": 7.21
      }
     ]
    },
@@ -52679,9 +54803,9 @@
     "printing": "Holofoil - Japanese",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 3.8,
-     "priceChange30d": 9.86,
-     "priceChange90d": -43.18,
+     "priceChange7d": 4.72,
+     "priceChange30d": 16.11,
+     "priceChange90d": -42.49,
      "minPrice1y": 4.57,
      "maxPrice1y": 12.93,
      "minPriceAllTime": 4.57,
@@ -52830,7 +54954,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 5.46
+      "price": 5.48
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.55
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.55
      }
     ]
    },
@@ -52880,8 +55012,8 @@
     "tcgplayer": null,
     "cardmarket": {
      "printing": "normal",
-     "avg": 7.98,
-     "trend": 5.45,
+     "avg": 5.03,
+     "trend": 5.31,
      "avg30": 4.99
     },
     "since": "2026-11-03",
@@ -53005,6 +55137,19 @@
      {
       "date": "2026-12-01",
       "price": 5.45
+     },
+     {
+      "date": "2026-12-02",
+      "price": 5.38,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 5.31
+     },
+     {
+      "date": "2026-12-04",
+      "price": 5.31
      }
     ]
    },
@@ -53035,9 +55180,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F132+Mega+Evolution+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Normal",
    "condition": "Near Mint",
-   "price": 0.28,
-   "change3m": 0.16666666666666682,
-   "change1y": 2.1111111111111116,
+   "price": 0.27,
+   "change3m": 0.1250000000000001,
+   "change1y": 2.0000000000000004,
    "sold3m": 1914,
    "sold1y": 11456,
    "history": [
@@ -53325,6 +55470,11 @@
      "date": "2026-12-02",
      "price": 0.28,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.27,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -53338,14 +55488,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "normal",
-     "market": 0.21,
-     "low": 0.01,
-     "mid": 0.24
+     "market": 0.29,
+     "low": 0.02,
+     "mid": 0.25
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 0.07,
-     "trend": 0.06,
+     "trend": 0.07,
      "avg30": 0.07
     },
     "since": "2026-11-03",
@@ -53468,6 +55618,19 @@
      {
       "date": "2026-12-01",
       "price": 0.21
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.24,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.28
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.29
      }
     ],
     "historyCardmarket": [
@@ -53589,6 +55752,19 @@
      {
       "date": "2026-12-01",
       "price": 0.06
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.07,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.07
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.07
      }
     ]
    },
@@ -53596,9 +55772,9 @@
     "printing": "Normal",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 12,
-     "priceChange30d": 33.33,
-     "priceChange90d": 7.69,
+     "priceChange7d": 8,
+     "priceChange30d": 22.73,
+     "priceChange90d": 22.73,
      "minPrice1y": 0.07,
      "maxPrice1y": 0.32,
      "minPriceAllTime": 0.05,
@@ -53752,6 +55928,14 @@
      {
       "date": "2026-12-02",
       "price": 0.28
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.27
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.27
      }
     ]
    },
@@ -53784,9 +55968,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F132+Mega+Evolution+Reverse+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Reverse Holofoil",
    "condition": "Near Mint",
-   "price": 0.3,
-   "change3m": -0.09090909090909098,
-   "change1y": 0.03448275862068969,
+   "price": 0.32,
+   "change3m": -0.030303030303030328,
+   "change1y": 0.10344827586206906,
    "sold3m": 1253,
    "sold1y": 5308,
    "history": [
@@ -54074,6 +56258,11 @@
      "date": "2026-12-02",
      "price": 0.3,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 0.32,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -54089,14 +56278,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "reverse-holofoil",
-     "market": 0.32,
+     "market": 0.3,
      "low": 0.03,
-     "mid": 0.34
+     "mid": 0.32
     },
     "cardmarket": {
      "printing": "holo",
      "avg": 0.2,
-     "trend": 0.15,
+     "trend": 0.16,
      "avg30": 0.19
     },
     "since": "2026-11-03",
@@ -54219,6 +56408,19 @@
      {
       "date": "2026-12-01",
       "price": 0.32
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.31,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.3
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.3
      }
     ],
     "historyCardmarket": [
@@ -54340,6 +56542,19 @@
      {
       "date": "2026-12-01",
       "price": 0.15
+     },
+     {
+      "date": "2026-12-02",
+      "price": 0.15,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.16
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.16
      }
     ]
    },
@@ -54347,9 +56562,9 @@
     "printing": "Reverse Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -9.09,
-     "priceChange30d": 11.11,
-     "priceChange90d": -6.25,
+     "priceChange7d": -5.88,
+     "priceChange30d": 6.67,
+     "priceChange90d": 0,
      "minPrice1y": 0.17,
      "maxPrice1y": 0.69,
      "minPriceAllTime": 0.16,
@@ -54502,7 +56717,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 0.3
+      "price": 0.31
+     },
+     {
+      "date": "2026-12-03",
+      "price": 0.32
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.32
      }
     ]
    },
@@ -54535,9 +56758,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+001%2F132+Mega+Evolution+Pok%C3%A9mon+Day+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 40.57,
-   "change3m": 2.6948998178506374,
-   "change1y": 1.8854907539118064,
+   "price": 39.16,
+   "change3m": 2.39047619047619,
+   "change1y": 1.785206258890469,
    "sold3m": 414,
    "sold1y": 1619,
    "history": [
@@ -54745,6 +56968,11 @@
      "date": "2026-12-02",
      "price": 40.57,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 39.16,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -54758,9 +56986,9 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": -0.1,
-     "priceChange30d": -9.76,
-     "priceChange90d": 242.94,
+     "priceChange7d": -3.17,
+     "priceChange30d": -15.95,
+     "priceChange90d": 232.15,
      "minPrice1y": 10.11,
      "maxPrice1y": 48.68,
      "minPriceAllTime": 10.11,
@@ -54913,7 +57141,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 40.57
+      "price": 40.08
+     },
+     {
+      "date": "2026-12-03",
+      "price": 39.16
+     },
+     {
+      "date": "2026-12-04",
+      "price": 39.16
      }
     ]
    },
@@ -54944,9 +57180,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+133%2F132+Mega+Evolution+Holo+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 15.73,
-   "change3m": -0.1920903954802259,
-   "change1y": 0.2279469164715066,
+   "price": 15.99,
+   "change3m": -0.1286103542234333,
+   "change1y": 0.24824355971896953,
    "sold3m": 994,
    "sold1y": 6299,
    "history": [
@@ -55234,6 +57470,11 @@
      "date": "2026-12-02",
      "price": 15.73,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 15.99,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -55249,14 +57490,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "holofoil",
-     "market": 16.44,
-     "low": 12.86,
-     "mid": 18
+     "market": 15.94,
+     "low": 13.85,
+     "mid": 18.42
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 23.94,
-     "trend": 17.19,
+     "trend": 17.72,
      "avg30": 20.69
     },
     "since": "2026-11-03",
@@ -55379,6 +57620,19 @@
      {
       "date": "2026-12-01",
       "price": 16.44
+     },
+     {
+      "date": "2026-12-02",
+      "price": 16.09,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 15.73
+     },
+     {
+      "date": "2026-12-04",
+      "price": 15.94
      }
     ],
     "historyCardmarket": [
@@ -55500,6 +57754,19 @@
      {
       "date": "2026-12-01",
       "price": 17.19
+     },
+     {
+      "date": "2026-12-02",
+      "price": 17.45,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 17.72
+     },
+     {
+      "date": "2026-12-04",
+      "price": 17.72
      }
     ]
    },
@@ -55507,9 +57774,9 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 1.35,
-     "priceChange30d": -8.81,
-     "priceChange90d": -24.27,
+     "priceChange7d": 4.03,
+     "priceChange30d": 0,
+     "priceChange90d": -21.89,
      "minPrice1y": 12.35,
      "maxPrice1y": 28.07,
      "minPriceAllTime": 12.35,
@@ -55662,7 +57929,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 15.73
+      "price": 15.94
+     },
+     {
+      "date": "2026-12-03",
+      "price": 15.99
+     },
+     {
+      "date": "2026-12-04",
+      "price": 15.99
      }
     ]
    },
@@ -55695,9 +57970,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+133%2F132+Mega+Evolution+Expansion+Stamp+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 13.81,
-   "change3m": -0.23106904231625836,
-   "change1y": -0.13089993706733793,
+   "price": 14.23,
+   "change3m": -0.14431749849669265,
+   "change1y": -0.10446821900566394,
    "sold3m": 1328,
    "sold1y": 11134,
    "history": [
@@ -55985,6 +58260,11 @@
      "date": "2026-12-02",
      "price": 13.81,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 14.23,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -55999,9 +58279,9 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 1.4,
-     "priceChange30d": -10.67,
-     "priceChange90d": -23.36,
+     "priceChange7d": 5.41,
+     "priceChange30d": -5.64,
+     "priceChange90d": -22.11,
      "minPrice1y": 12,
      "maxPrice1y": 31.31,
      "minPriceAllTime": 12,
@@ -56155,6 +58435,14 @@
      {
       "date": "2026-12-02",
       "price": 13.81
+     },
+     {
+      "date": "2026-12-03",
+      "price": 14.23
+     },
+     {
+      "date": "2026-12-04",
+      "price": 14.23
      }
     ]
    },
@@ -56185,9 +58473,9 @@
    "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Bulbasaur+037+Mega+Evolution+Promos+First+Partner+Illustration+Collection+pokemon+card&_sacat=0&LH_Sold=1&LH_Complete=1",
    "printing": "Holofoil",
    "condition": "Near Mint",
-   "price": 18.25,
-   "change3m": -0.30103408655687475,
-   "change1y": -0.47916666666666663,
+   "price": 18.43,
+   "change3m": -0.18703131892368777,
+   "change1y": -0.4740296803652968,
    "sold3m": 1735,
    "sold1y": 8498,
    "history": [
@@ -56385,6 +58673,11 @@
      "date": "2026-12-02",
      "price": 18.25,
      "sold": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 18.43,
+     "sold": null
     }
    ],
    "source": "TCGplayer",
@@ -56400,14 +58693,14 @@
     "lang": "en",
     "tcgplayer": {
      "printing": "holofoil",
-     "market": 18.29,
+     "market": 18.77,
      "low": 15.99,
-     "mid": 20.78
+     "mid": 20.99
     },
     "cardmarket": {
      "printing": "normal",
      "avg": 23.98,
-     "trend": 20.27,
+     "trend": 20.88,
      "avg30": 20.86
     },
     "since": "2026-11-03",
@@ -56509,6 +58802,19 @@
      {
       "date": "2026-12-01",
       "price": 18.29
+     },
+     {
+      "date": "2026-12-02",
+      "price": 18.24,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 18.2
+     },
+     {
+      "date": "2026-12-04",
+      "price": 18.77
      }
     ],
     "historyCardmarket": [
@@ -56630,6 +58936,19 @@
      {
       "date": "2026-12-01",
       "price": 20.27
+     },
+     {
+      "date": "2026-12-02",
+      "price": 20.57,
+      "est": true
+     },
+     {
+      "date": "2026-12-03",
+      "price": 20.88
+     },
+     {
+      "date": "2026-12-04",
+      "price": 20.88
      }
     ]
    },
@@ -56637,9 +58956,9 @@
     "printing": "Holofoil",
     "condition": "Near Mint",
     "stats": {
-     "priceChange7d": 0.66,
-     "priceChange30d": 0.16,
-     "priceChange90d": -35.6,
+     "priceChange7d": -0.27,
+     "priceChange30d": 1.82,
+     "priceChange90d": -35.08,
      "minPrice1y": 17.61,
      "maxPrice1y": 58.61,
      "minPriceAllTime": 17.61,
@@ -56792,7 +59111,15 @@
      },
      {
       "date": "2026-12-02",
-      "price": 18.25
+      "price": 18.73
+     },
+     {
+      "date": "2026-12-03",
+      "price": 18.43
+     },
+     {
+      "date": "2026-12-04",
+      "price": 18.43
      }
     ]
    },
@@ -56876,5 +59203,5 @@
    }
   }
  ],
- "dataThrough": "2026-12-02"
+ "dataThrough": "2026-12-04"
 }
