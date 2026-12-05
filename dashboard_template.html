@@ -311,13 +311,16 @@ function toast(text, kind = "") {
 function showModeBanner(error) {
   const el = document.getElementById("sync");
   el.className = "sync " + (error ? "error" : syncMode);
-  el.querySelector("span").textContent = error ? "Spreadsheet not connected" : syncMode === "excel" ? "Saving to checklist" : "Saving in this browser";
+  const hosted = location.protocol.startsWith("http") && !["127.0.0.1", "localhost"].includes(location.hostname);
+  el.querySelector("span").textContent = error ? "Spreadsheet not connected" : syncMode === "excel" ? "Saving to checklist" : hosted ? "View only · edits stay in this browser" : "Saving in this browser";
   el.title = error ? error : syncMode === "excel"
     ? "Ticking Have or changing a status saves straight to your Bulbasaur Checklist spreadsheet."
-    : "Opened as a plain file, so changes are only saved in this browser. Open the dashboard with “Open dashboard.bat” to save them to your spreadsheet.";
+    : "Have / status changes made here are only saved in this browser. To save them to your checklist, open the dashboard on your PC with “Open dashboard.bat”.";
 }
 async function loadSpreadsheetState() {
-  if (!location.protocol.startsWith("http")) return showModeBanner();  // opened as a plain file, not through serve.py
+  // Only serve.py on this computer can reach the checklist; a plain file or the GitHub Pages copy can't
+  const viaServe = ["127.0.0.1", "localhost"].includes(location.hostname) && location.port === "8765";
+  if (!viaServe) return showModeBanner();
   try {
     const r = await fetch("/api/state", {headers: API_HEADERS});
     const body = await r.json();
@@ -645,6 +648,7 @@ function renderCard(c, fromEl) {
         <div class="own"><label class="toggle${isOwned(c) ? " on" : ""}"><input type="checkbox" id="have" ${isOwned(c) ? "checked" : ""}> I have this</label>
           <select id="status" aria-label="Order status">${STATUSES.map(s => `<option value="${s}"${s === statusOf(c) ? " selected" : ""}>${s || "Not ordered"}</option>`).join("")}</select></div>
         ${c.note ? `<p class="note">Checklist note: ${esc(c.note)}</p>` : ""}
+        ${syncMode === "excel" ? "" : `<p class="note">Changes here are saved in this browser only. Open the dashboard on your PC with “Open dashboard.bat” to save them to your checklist.</p>`}
         <div class="links">${links}</div></div>
     </div>
     ${mkts ? `<div class="grid fadein"><div class="panel"><h3>Other markets</h3>${mkts}</div></div>` : ""}
