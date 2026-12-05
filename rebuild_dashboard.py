@@ -1,8 +1,8 @@
 """Rebuild dashboard.html from the prices already saved, without downloading anything.
 
-Uses the cards from the last full run (data/prices.json) and attaches every day of JustTCG and
-TCGdex history collected since, including estimates for missed days (fill_gaps.py).
-To also re-read the checklist and refresh TCGplayer/PriceCharting, run fetch_prices.py instead.
+Uses the prices from the last full run (data/prices.json), the have / status marks in collection.csv,
+and every day of JustTCG and TCGdex history collected since, including estimates for missed days
+(fill_gaps.py). To refresh TCGplayer/PriceCharting too, run fetch_prices.py first (Update prices.bat does both).
 
 Run:  python rebuild_dashboard.py
 """
@@ -11,7 +11,9 @@ import json
 import re
 from pathlib import Path
 
+import fetch_prices
 import fill_gaps
+from collection import read_collection
 import justtcg_snapshot
 import tcgdex_snapshot
 
@@ -19,8 +21,17 @@ HERE = Path(__file__).parent
 DATA = HERE / "data"
 
 fill_gaps.fill()
+REPO = "schubey/bulbasaur-prices"  # where the dashboard saves have / status changes
+
 payload = json.loads((DATA / "prices.json").read_text(encoding="utf-8"))
-cards = payload["cards"]
+# collection.csv decides which cards are listed and whether you have them; prices come from the last full run
+priced = {c["key"]: c for c in payload["cards"]}
+cards = []
+for c in read_collection():
+    old = priced.get(c["key"])
+    cards.append({**old, **c} if old else {**c, "price": None, "source": None})
+payload["cards"] = cards
+payload["repo"] = REPO
 latest = sorted(tcgdex_snapshot.SNAPSHOTS.glob("*.json"))[-1]
 tcgdex_snapshot.link_cards(cards, json.loads(latest.read_text(encoding="utf-8")))
 justtcg_snapshot.link_cards(cards)
@@ -41,12 +52,26 @@ def bring_up_to_date(c):
     if daily[-1]["date"] > h[-1]["date"]:
         h.append({"date": daily[-1]["date"], "price": daily[-1]["price"], "sold": None})
     c["price"] = h[-1]["price"]
+    # condition prices: use JustTCG's newest daily price for each condition, where it's newer
+    for cond, pts in (c.get("justtcgTiers") or {}).items():
+        if pts and pts[-1]["price"]:
+            c.setdefault("tiers", {})[cond] = pts[-1]["price"]
     c["change3m"] = (c["price"] - h[-14]["price"]) / h[-14]["price"] if len(h) > 13 and h[-14]["price"] else None
     start = [q for q in h if q["date"] >= (dt.date.fromisoformat(h[-1]["date"]) - dt.timedelta(days=365)).isoformat()]
     c["change1y"] = (c["price"] - start[0]["price"]) / start[0]["price"] if len(start) > 13 and start[0]["price"] else None
 
 
+def backfill_tier_history(c):
+    """Cards priced before fetch_prices.py saved every condition: read them from the saved TCGplayer download."""
+    if c.get("source") != "TCGplayer" or c.get("tierHistory") or not c.get("tcgId"):
+        return
+    saved = sorted((DATA / "raw").glob(f"*_{c['tcgId']}.json"))
+    if saved:
+        c["tierHistory"] = fetch_prices.tier_history(json.loads(saved[-1].read_text(encoding="utf-8")), c["printing"])
+
+
 for c in cards:
+    backfill_tier_history(c)
     bring_up_to_date(c)
 
 

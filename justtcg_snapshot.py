@@ -116,8 +116,11 @@ def link_cards(cards):
     for c in cards:
         if c.get("source") != "TCGplayer":
             continue
-        entries = [e for e in by_product.get(str(c["tcgId"]), [])
-                   if (e["printing"] or "").split(" - ")[0] == c["printing"] and e["condition"] == c["condition"]]
+        same_printing = [e for e in by_product.get(str(c["tcgId"]), []) if (e["printing"] or "").split(" - ")[0] == c["printing"]]
+        # daily prices for every condition of this printing, for the dashboard's by-condition chart
+        c["justtcgTiers"] = {e["condition"]: [{"date": d, "price": p} for d, p in e["prices"].items()]
+                             for e in same_printing if e["prices"]}
+        entries = [e for e in same_printing if e["condition"] == c["condition"]]
         if entries:
             e = entries[0]
             c["justtcg"] = {"printing": e["printing"], "condition": e["condition"], "stats": e.get("stats", {}),

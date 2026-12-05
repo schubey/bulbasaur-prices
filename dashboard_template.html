@@ -29,6 +29,8 @@
   --need: #d5d9d4;
   --shadow: 0 1px 2px rgba(0,0,0,.05), 0 8px 24px rgba(0,0,0,.06);
 }
+:root { --c-nm: #12924b; --c-lp: #7cb518; --c-mp: #d9a400; --c-hp: #ec7a1c; --c-dmg: #d33a2f; }
+:root[data-theme="dark"] { --c-nm: #3fcf7f; --c-lp: #a6d94a; --c-mp: #f2c12e; --c-hp: #ff9442; --c-dmg: #ff6b5f; }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #0c0e0d;
@@ -208,6 +210,20 @@ main { overflow-y: auto; min-height: 0; }
 .toggle { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 9px; padding: 7px 12px; cursor: pointer; background: var(--panel-2); font-weight: 600; }
 .toggle input { width: 16px; height: 16px; accent-color: var(--owned); margin: 0; cursor: pointer; }
 .toggle.on { border-color: var(--owned); background: var(--up-soft); }
+.clegend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.clegend button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border); background: var(--panel-2); border-radius: 999px; padding: 3px 10px; font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--text); }
+.clegend button i { width: 10px; height: 10px; border-radius: 3px; }
+.clegend button b { font-weight: 600; color: var(--text-2); font-variant-numeric: tabular-nums; }
+.clegend button.off { opacity: .4; }
+.clegend button.off i { background: var(--muted) !important; }
+.condpick { display: flex; align-items: center; gap: 4px; margin-top: 12px; flex-wrap: wrap; }
+.condpick .muted { font-size: 12px; margin-right: 6px; }
+.condpick button { border: 1px solid var(--border); background: var(--panel-2); border-radius: 8px; padding: 5px 0; width: 42px; font-weight: 600; font-size: 12.5px; cursor: pointer; color: var(--text-2); }
+.condpick button:hover { background: var(--hover); }
+.condpick button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.ladder .lr.mine .lbl, .ladder .lr.mine .val { color: var(--accent); }
+.ladder .lr.mine .track { outline: 2px solid var(--accent); outline-offset: 1px; }
+.row .sub b.cond { font-weight: 700; color: var(--accent); font-size: 11px; border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; margin-right: 2px; }
 .own select { border: 1px solid var(--border); border-radius: 9px; padding: 7px 10px; background: var(--panel-2); cursor: pointer; }
 .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .links a { border: 1px solid var(--border); border-radius: 9px; padding: 6px 11px; font-size: 13px; color: var(--text); background: var(--panel-2); }
@@ -225,9 +241,35 @@ main { overflow-y: auto; min-height: 0; }
 .toast.show { opacity: 1; transform: translateX(-50%); }
 .toast.error { background: var(--down); color: #fff; }
 
+dialog { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); color: var(--text); padding: 22px 24px; max-width: 520px; box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(0,0,0,.4); }
+dialog h2 { margin: 0 0 8px; font-size: 18px; }
+dialog p, dialog li { font-size: 13.5px; color: var(--text-2); }
+dialog ol { padding-left: 20px; margin: 8px 0 12px; display: grid; gap: 4px; }
+dialog code { font-size: 12.5px; background: var(--hover); padding: 1px 5px; border-radius: 4px; }
+dialog input { width: 100%; padding: 9px 11px; border: 1px solid var(--border); border-radius: 9px; background: var(--panel-2); font-family: ui-monospace, monospace; font-size: 13px; }
+dialog .err { color: var(--down); min-height: 1em; margin: 6px 0 0; }
+dialog .small { font-size: 12px; }
+.dlgbtns { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.dlgbtns button { border: 1px solid var(--border); background: var(--panel-2); border-radius: 9px; padding: 7px 14px; cursor: pointer; font-weight: 600; }
+.dlgbtns button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.sync { cursor: pointer; }
 .fadein { animation: fadein .28s ease both; }
 @keyframes fadein { from { opacity: 0; transform: translateY(6px); } }
-@media (prefers-reduced-motion: reduce) { .fadein { animation: none; } }
+@media (prefers-reduced-motion: reduce) { dialog { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); color: var(--text); padding: 22px 24px; max-width: 520px; box-shadow: var(--shadow); }
+dialog::backdrop { background: rgba(0,0,0,.4); }
+dialog h2 { margin: 0 0 8px; font-size: 18px; }
+dialog p, dialog li { font-size: 13.5px; color: var(--text-2); }
+dialog ol { padding-left: 20px; margin: 8px 0 12px; display: grid; gap: 4px; }
+dialog code { font-size: 12.5px; background: var(--hover); padding: 1px 5px; border-radius: 4px; }
+dialog input { width: 100%; padding: 9px 11px; border: 1px solid var(--border); border-radius: 9px; background: var(--panel-2); font-family: ui-monospace, monospace; font-size: 13px; }
+dialog .err { color: var(--down); min-height: 1em; margin: 6px 0 0; }
+dialog .small { font-size: 12px; }
+.dlgbtns { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.dlgbtns button { border: 1px solid var(--border); background: var(--panel-2); border-radius: 9px; padding: 7px 14px; cursor: pointer; font-weight: 600; }
+.dlgbtns button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.sync { cursor: pointer; }
+.fadein { animation: none; } }
 </style>
 </head>
 <body>
@@ -271,6 +313,23 @@ main { overflow-y: auto; min-height: 0; }
   <main id="main"></main>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="connect" aria-labelledby="connTitle">
+  <form method="dialog">
+    <h2 id="connTitle">Connect GitHub</h2>
+    <p>Have / status changes are saved to <code>collection.csv</code> in your GitHub repo. To let this browser save them, give it a token once:</p>
+    <ol>
+      <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token ↗</a> (signed in as yourself).</li>
+      <li><b>Repository access:</b> Only select repositories → <b>bulbasaur-prices</b>.</li>
+      <li><b>Permissions:</b> Repository permissions → <b>Contents</b> → <b>Read and write</b>.</li>
+      <li>Pick an expiration (up to a year), click <b>Generate token</b>, and paste it here.</li>
+    </ol>
+    <p id="connState" class="muted"></p>
+    <input id="tokenInput" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false" aria-label="GitHub token">
+    <p id="connErr" class="err" role="alert"></p>
+    <p class="muted small">The token stays in this browser only. Do it once on each computer and browser you edit from.</p>
+    <div class="dlgbtns"><button value="cancel" formnovalidate>Cancel</button><button type="submit" id="disconnect" hidden>Disconnect</button><button type="submit" class="primary" id="saveToken">Connect</button></div>
+  </form>
+</dialog>
 
 <script>
 const DATA = /*__DATA__*/null;
@@ -291,66 +350,154 @@ const RANGES = [["1M", 31], ["3M", 92], ["6M", 183], ["1Y", 366], ["All", 1e5]];
 const LAST = toTime(DATA.dataThrough || DATA.generated);
 
 // ---------- have / status ----------
-// Opened through serve.py ("Open dashboard.bat"): read from and saved to the Excel checklist
-// (Owned checkbox column, "ordered" / "en route" in Notes).
-// Opened as a plain file: starts from the spreadsheet as of the last price update; changes stay in this browser.
-const STORE_KEY = "bulbasaur-tracker-status-v1";
-const API_HEADERS = {"X-Bulbasaur-Tracker": "1"};
-let saved = {}, syncMode = "browser";
-try { saved = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { saved = {}; }
-const isOwned = c => saved[c.key]?.owned ?? c.owned;
-const statusOf = c => saved[c.key]?.status ?? (c.enRoute ? "En route" : "");
+// collection.csv in the GitHub repo is the master list. The page loads the latest copy when it opens,
+// and saves each change straight back to it with a GitHub token kept in this browser.
+const REPO = DATA.repo || "schubey/bulbasaur-prices";
+const CONTENTS_API = `https://api.github.com/repos/${REPO}/contents/collection.csv`;
+const TOKEN_KEY = "bulbasaur-tracker-github-token";
+let marks = {}, syncState = "loading", syncError = "";
+const getToken = () => { try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } };
+const isOwned = c => marks[c.key]?.owned ?? c.owned;
+const statusOf = c => marks[c.key]?.status ?? (c.status ?? (c.enRoute ? "En route" : ""));
 const stateOf = c => isOwned(c) ? "Have" : statusOf(c) || "Need";
+const conditionOf = c => marks[c.key]?.condition ?? c.myCondition ?? "";
+const COND_FULL = {NM: "Near Mint", LP: "Lightly Played", MP: "Moderately Played", HP: "Heavily Played", DMG: "Damaged"};
+// What your copy is worth: the price for its condition when TCGplayer has one, otherwise the card's usual price
+const copyValue = c => { const cond = conditionOf(c), t = cond ? c.tiers?.[COND_FULL[cond]] : null; return t ?? c.price; };
 
 let toastTimer;
 function toast(text, kind = "") {
   const el = document.getElementById("toast");
   el.textContent = text; el.className = "toast show " + kind;
-  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.className = "toast " + kind, kind === "error" ? 6000 : 2400);
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.className = "toast " + kind, kind === "error" ? 6000 : 2600);
 }
-function showModeBanner(error) {
-  const el = document.getElementById("sync");
-  el.className = "sync " + (error ? "error" : syncMode);
-  const hosted = location.protocol.startsWith("http") && !["127.0.0.1", "localhost"].includes(location.hostname);
-  el.querySelector("span").textContent = error ? "Spreadsheet not connected" : syncMode === "excel" ? "Saving to checklist" : hosted ? "View only · edits stay in this browser" : "Saving in this browser";
-  el.title = error ? error : syncMode === "excel"
-    ? "Ticking Have or changing a status saves straight to your Bulbasaur Checklist spreadsheet."
-    : "Have / status changes made here are only saved in this browser. To save them to your checklist, open the dashboard on your PC with “Open dashboard.bat”.";
+function showSync() {
+  const el = document.getElementById("sync"), connected = !!getToken();
+  el.className = "sync " + (syncState === "error" ? "error" : connected ? "excel" : "");
+  el.querySelector("span").textContent = syncState === "error" ? "GitHub problem" : connected ? "Saving to GitHub" : "View only · Connect GitHub";
+  el.title = syncState === "error" ? syncError : connected
+    ? `Have / status changes save straight to collection.csv in ${REPO}. Click to manage the connection.`
+    : "Click to connect GitHub so Have / status changes save to collection.csv from any computer.";
 }
-async function loadSpreadsheetState() {
-  // Only serve.py on this computer can reach the checklist; a plain file or the GitHub Pages copy can't
-  const viaServe = ["127.0.0.1", "localhost"].includes(location.hostname) && location.port === "8765";
-  if (!viaServe) return showModeBanner();
-  try {
-    const r = await fetch("/api/state", {headers: API_HEADERS});
-    const body = await r.json();
-    if (!r.ok) throw new Error(body.error);
-    saved = body;
-    syncMode = "excel";
-    showModeBanner();
-  } catch (e) {
-    showModeBanner(`Couldn't read your spreadsheet (${e.message}). Changes will only be saved in this browser.`);
+
+// CSV the same way Python's csv module writes it: quotes only where needed, \n line ends
+function parseCSV(text) {
+  const rows = []; let row = [], f = "", q = false;
+  text = text.replace(/^﻿/, "");
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (q) { if (ch === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += ch; }
+    else if (ch === '"') q = true;
+    else if (ch === ",") { row.push(f); f = ""; }
+    else if (ch === "\n" || ch === "\r") { if (ch === "\r" && text[i + 1] === "\n") i++; row.push(f); rows.push(row); row = []; f = ""; }
+    else f += ch;
   }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  return rows;
 }
+const csvField = v => /[",\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+const toCSV = rows => rows.map(r => r.map(csvField).join(",")).join("\n") + "\n";
+// same key as collection.py's card_key
+function rowKey(r, h) {
+  const g = k => (r[h.indexOf(k)] ?? "").trim();
+  return [g("number"), g("set") || "None", g("variant") || "None", g("language") || "None", parseInt(g("copy")) || 1].join("|");
+}
+function marksFrom(rows) {
+  const h = rows[0], out = {};
+  for (const r of rows.slice(1)) {
+    if (r.length < h.length - 1) continue;
+    const owned = ["yes", "y", "true", "1", "x"].includes((r[h.indexOf("owned")] || "").trim().toLowerCase());
+    const st = (r[h.indexOf("status")] || "").trim().toLowerCase();
+    const cond = h.includes("condition") ? (r[h.indexOf("condition")] || "").trim().toUpperCase() : "";
+    out[rowKey(r, h)] = {owned, status: st === "ordered" ? "Ordered" : st === "en route" ? "En route" : "", condition: COND_FULL[cond] ? cond : ""};
+  }
+  return out;
+}
+const b64decode = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g, "")), ch => ch.charCodeAt(0)));
+function b64encode(text) {
+  const bytes = new TextEncoder().encode(text); let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+async function gh(method = "GET", body) {
+  const headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}, token = getToken();
+  if (token) headers.Authorization = "Bearer " + token;
+  if (body) headers["Content-Type"] = "application/json";
+  const r = await fetch(CONTENTS_API + (method === "GET" ? "?ref=main&t=" + Date.now() : ""), {method, headers, cache: "no-store", body: body && JSON.stringify(body)});
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) { const e = new Error(data.message || r.statusText); e.status = r.status; throw e; }
+  return data;
+}
+function explain(e) {
+  if (e.status === 401) return "GitHub didn't accept the token (it may have expired). Click the status at the top to paste a new one.";
+  if (e.status === 403 || e.status === 404) return getToken()
+    ? `The token can't write to ${REPO}. It needs access to that repository with Contents set to “Read and write”.`
+    : "GitHub is limiting requests from this network for now. Try again in a few minutes.";
+  if (e.status === 409 || e.status === 422) return "Someone else changed the collection at the same moment. Try again.";
+  return e.message === "Failed to fetch" ? "Couldn't reach GitHub. Check your internet connection." : e.message;
+}
+
+// Load the latest marks (anyone can read a public repo, so no token is needed for this)
+async function loadMarks() {
+  try {
+    const data = await gh();
+    marks = marksFrom(parseCSV(b64decode(data.content)));
+    syncState = "ok";
+  } catch (e) {
+    syncState = "error"; syncError = "Showing the marks from the last price update. " + explain(e);
+  }
+  showSync();
+}
+
 async function setState(c, patch) {
-  const before = saved[c.key];
-  saved[c.key] = {owned: isOwned(c), status: statusOf(c), ...patch};
-  if (syncMode !== "excel") {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); } catch (e) { /* storage blocked: keeps working for this visit */ }
-    return;
-  }
-  try {
-    const r = await fetch("/api/card", {method: "POST", headers: {...API_HEADERS, "Content-Type": "application/json"},
-      body: JSON.stringify({key: c.key, ...patch})});
-    const body = await r.json();
-    if (!r.ok) throw new Error(body.error);
-    saved[c.key] = body;
-    toast(`Saved to checklist: ${c.name} ${c.number}`);
-  } catch (e) {
-    saved[c.key] = before;
-    toast(`Not saved: ${e.message}`, "error");
+  if (!getToken()) { openConnect(); return false; }
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const file = await gh();
+      const rows = parseCSV(b64decode(file.content)), h = rows[0];
+      const r = rows.slice(1).find(r => rowKey(r, h) === c.key);
+      if (!r) throw new Error("This card isn't in collection.csv any more. Run Update prices to refresh the dashboard.");
+      if (patch.owned != null) r[h.indexOf("owned")] = patch.owned ? "yes" : "no";
+      if (patch.status != null) r[h.indexOf("status")] = patch.status;
+      if (patch.condition != null) {
+        if (!h.includes("condition")) { const at = h.indexOf("status") + 1; rows.forEach((x, i) => x.splice(at, 0, i ? "" : "condition")); }
+        r[h.indexOf("condition")] = patch.condition;
+      }
+      const what = patch.owned != null ? (patch.owned ? "Have" : "Don't have") : patch.status != null ? (patch.status || "Not ordered") : `Condition ${patch.condition || "cleared"}`;
+      await gh("PUT", {message: `${what}: ${c.name} ${c.number} (${c.set}${c.variant && c.variant !== "Standard" ? ", " + c.variant : ""})`,
+        content: b64encode(toCSV(rows)), sha: file.sha, branch: "main"});
+      marks = marksFrom(rows);
+      syncState = "ok"; showSync();
+      toast(`Saved to GitHub: ${c.name} ${c.number}`);
+      return true;
+    } catch (e) {
+      if ((e.status === 409 || e.status === 422) && attempt === 0) continue;  // the file changed in between: reload and retry once
+      toast("Not saved. " + explain(e), "error");
+      return false;
+    }
   }
 }
+
+// ---------- GitHub connection dialog ----------
+function openConnect() {
+  const d = document.getElementById("connect"), has = !!getToken();
+  d.querySelector("#tokenInput").value = "";
+  d.querySelector("#disconnect").hidden = !has;
+  d.querySelector("#connState").textContent = has ? "This browser is connected. Paste a new token to replace it, or disconnect." : "";
+  d.querySelector("#connErr").textContent = "";
+  d.showModal();
+}
+document.getElementById("sync").addEventListener("click", openConnect);
+document.getElementById("connect").addEventListener("submit", async e => {
+  if (e.submitter?.value === "cancel") return;
+  e.preventDefault();
+  const d = e.currentTarget, token = d.querySelector("#tokenInput").value.trim(), err = d.querySelector("#connErr");
+  if (e.submitter?.id === "disconnect") { try { localStorage.removeItem(TOKEN_KEY); } catch (x) {} d.close(); showSync(); start(); toast("Disconnected from GitHub"); return; }
+  if (!token) { err.textContent = "Paste your token first."; return; }
+  try { localStorage.setItem(TOKEN_KEY, token); } catch (x) { err.textContent = "This browser won't let the page store the token."; return; }
+  try { await gh(); } catch (x) { try { localStorage.removeItem(TOKEN_KEY); } catch (y) {} err.textContent = explain(x); return; }
+  d.close(); await loadMarks(); start(); toast("Connected. Changes now save to GitHub.");
+});
 
 // ---------- price series ----------
 // TCGplayer cards: weekly TCGplayer history, then JustTCG's daily prices (same TCGplayer market data) once they start.
@@ -488,11 +635,12 @@ function valueIndex(list, days) {
 // ---------- top bar ----------
 const priced = cards.filter(c => c.price != null);
 const total = arr => arr.reduce((a, c) => a + (c.price || 0), 0);
+const mineTotal = arr => arr.reduce((a, c) => a + (copyValue(c) || 0), 0);
 const GROUPS = [["Have", "var(--owned)"], ["En route", "var(--enroute)"], ["Ordered", "var(--ordered)"], ["Need", "var(--need)"]];
 function renderTop() {
   const set30 = change(valueIndex(cards, 31).pts), mine = cards.filter(isOwned), mine30 = change(valueIndex(mine, 31).pts);
   document.getElementById("tbSet").innerHTML = `${moneyShort(total(priced))}<small class="${dir(set30)}" title="Change over the last 30 days">${arrow(set30)} ${pctText(set30)} <span class="muted" style="font-weight:500">30d</span></small>`;
-  document.getElementById("tbMine").innerHTML = `${moneyShort(total(mine))}<small class="${dir(mine30)}" title="Change over the last 30 days">${arrow(mine30)} ${pctText(mine30)} <span class="muted" style="font-weight:500">30d</span></small>`;
+  document.getElementById("tbMine").innerHTML = `${moneyShort(mineTotal(mine))}<small class="${dir(mine30)}" title="Change over the last 30 days">${arrow(mine30)} ${pctText(mine30)} <span class="muted" style="font-weight:500">30d</span></small>`;
   const counts = GROUPS.map(([g, col]) => [g, col, cards.filter(c => stateOf(c) === g).length]);
   document.getElementById("tbOwned").textContent = `${counts[0][2]} / ${cards.length}`;
   document.getElementById("tbBar").innerHTML = counts.filter(g => g[2]).map(([g, col, n]) => `<span style="flex:${n};background:${col}" title="${g}: ${n}"></span>`).join("");
@@ -530,7 +678,7 @@ function renderList() {
       : `<span class="pill ${dir(r.chg)}">${pctText(r.chg)}${r.per && r.per !== "30d" ? `<span class="per">${r.per}</span>` : ""}</span>`;
     return `<div class="row${c.row === selected ? " sel" : ""}" role="option" aria-selected="${c.row === selected}" data-row="${c.row}">
       <div class="thumbwrap">${art(c)}${badge(c)}</div>
-      <div style="min-width:0"><div class="nm">${esc(c.set)}<span class="no">${esc(c.number)}</span></div><div class="sub">${esc([c.name !== "Bulbasaur" && c.name, c.variant, c.language].filter(v => v && v !== "Standard").join(" · ") || "Standard")}</div></div>
+      <div style="min-width:0"><div class="nm">${esc(c.set)}<span class="no">${esc(c.number)}</span></div><div class="sub">${isOwned(c) && conditionOf(c) ? `<b class="cond">${conditionOf(c)}</b> ` : ""}${esc([c.name !== "Bulbasaur" && c.name, c.variant, c.language].filter(v => v && v !== "Standard").join(" · ") || "Standard")}</div></div>
       <div>${spark(r.pts, r.chg)}</div>
       <div class="px"><div class="p">${money(c.price)}</div>${pill}</div></div>`;
   }).join("") || `<div class="empty">No cards match.</div>`;
@@ -549,7 +697,7 @@ function renderOverview() {
   const list = ovWho === "set" ? cards : cards.filter(isOwned);
   const days = RANGES.find(r => r[0] === ovRange)[1];
   const idx = valueIndex(list, days), chg = change(idx.pts), d = dir(chg);
-  const now = total(list.filter(c => c.price != null));
+  const now = ovWho === "set" ? total(list.filter(c => c.price != null)) : mineTotal(list);
   const need = cards.filter(c => !isOwned(c)), needPriced = need.filter(c => c.price != null);
   const counts = GROUPS.map(([g, col]) => [g, col, cards.filter(c => stateOf(c) === g).length]);
   const movers = priced.map(c => ({c, ...recentCache.get(c.row)})).filter(m => m.chg != null && m.per === "30d" && Math.abs(m.chg) >= 0.005);
@@ -587,20 +735,97 @@ function renderOverview() {
   main.querySelectorAll(".mover").forEach(m => m.addEventListener("click", () => openCard(+m.dataset.row, m.querySelector(".art"))));
 }
 
+// ---------- price by condition: one line per condition ----------
+const COND_COLORS = {"Near Mint": "var(--c-nm)", "Lightly Played": "var(--c-lp)", "Moderately Played": "var(--c-mp)", "Heavily Played": "var(--c-hp)", "Damaged": "var(--c-dmg)"};
+const hiddenConds = new Set();
+// Weekly TCGplayer prices for each condition, then JustTCG's daily ones once they start (same as series())
+function tierSeries(c) {
+  const weekly = c.tierHistory || {}, daily = c.justtcgTiers || {};
+  return TIERS.map(([full, abbr]) => {
+    const d = (daily[full] || []).filter(p => p.price > 0), start = d.length ? d[0].date : "9999";
+    const pts = [...(weekly[full] || []).filter(p => p.date < start && p.price > 0).map(p => ({...p, kind: "week"})), ...d.map(p => ({...p, kind: "day"}))];
+    return {full, abbr, color: COND_COLORS[full], pts};
+  }).filter(s => s.pts.length >= 2);
+}
+function multiChart(el, list, {height = 280} = {}) {
+  el.innerHTML = "";
+  const shown = list.filter(s => !hiddenConds.has(s.full) && s.pts.length);
+  const allPts = shown.flatMap(s => s.pts);
+  if (shown.length === 0 || new Set(allPts.map(p => p.date)).size < 2) { el.innerHTML = `<div class="empty">Not enough price history for this range yet.</div>`; return; }
+  const W = el.clientWidth || 700, H = height, m = {t: 12, r: 8, b: 26, l: 8};
+  const dates = [...new Set(allPts.map(p => p.date))].sort(), xs = dates.map(toTime);
+  const x0 = xs[0], x1 = xs.at(-1), ys = allPts.map(p => p.price);
+  let lo = Math.min(...ys), hi = Math.max(...ys);
+  const pad = (hi - lo) * 0.1 || hi * 0.08 || 1; lo = Math.max(0, lo - pad); hi += pad;
+  const X = t => m.l + (t - x0) / (x1 - x0) * (W - m.l - m.r - 54), Y = v => m.t + (1 - (v - lo) / (hi - lo)) * (H - m.t - m.b);
+  let s = `<svg width="${W}" height="${H}" role="img" aria-label="Price by condition chart">`;
+  for (let i = 0; i <= 4; i++) {
+    const v = lo + (hi - lo) * i / 4, y = Y(v);
+    s += `<line x1="${m.l}" x2="${W - 54}" y1="${y}" y2="${y}" stroke="var(--grid)"/><text x="${W - 48}" y="${y + 4}">${v >= 100 ? "$" + Math.round(v).toLocaleString() : money(v)}</text>`;
+  }
+  const spanDays = (x1 - x0) / DAY, n = Math.min(6, Math.max(2, Math.floor((W - 60) / 110)));
+  for (let i = 0; i <= n; i++) {
+    const t = x0 + (x1 - x0) * i / n, d = new Date(t);
+    const txt = spanDays <= 120 ? d.toLocaleDateString(undefined, {month: "short", day: "numeric"}) : d.toLocaleDateString(undefined, {month: "short", year: spanDays > 400 ? "2-digit" : undefined});
+    s += `<text x="${X(t)}" y="${H - 6}" text-anchor="${i === 0 ? "start" : i === n ? "end" : "middle"}">${txt}</text>`;
+  }
+  const mine = COND_FULL[conditionOf(byRow.get(selected)) || ""];
+  // draw the cheapest conditions first so Near Mint ends up on top
+  [...shown].reverse().forEach(sr => {
+    const d = sr.pts.map((p, i) => `${i ? "L" : "M"}${X(toTime(p.date)).toFixed(1)},${Y(p.price).toFixed(1)}`).join("");
+    s += `<path d="${d}" fill="none" stroke="${sr.color}" stroke-width="${sr.full === mine ? 3 : 2}" stroke-linejoin="round" stroke-linecap="round"/>`;
+  });
+  s += `<line class="xh" y1="${m.t}" y2="${H - m.b}" stroke="var(--muted)" stroke-dasharray="3 3" visibility="hidden"/>`;
+  shown.forEach((sr, i) => s += `<circle class="dot" data-i="${i}" r="4" fill="${sr.color}" stroke="var(--panel)" stroke-width="2" visibility="hidden"/>`);
+  s += `<rect x="0" y="0" width="${W}" height="${H}" fill="transparent"/></svg>`;
+  el.innerHTML = s + '<div class="tip"></div>';
+  const svg = el.querySelector("svg"), tip = el.querySelector(".tip"), xh = svg.querySelector(".xh");
+  // price of a condition on a date = its latest price on or before that date
+  const at = (sr, date) => { let v = null; for (const p of sr.pts) { if (p.date <= date) v = p; else break; } return v; };
+  svg.addEventListener("mousemove", e => {
+    const mx = e.clientX - svg.getBoundingClientRect().left;
+    let i = 0, best = Infinity;
+    xs.forEach((t, j) => { const dd = Math.abs(X(t) - mx); if (dd < best) { best = dd; i = j; } });
+    const px = X(xs[i]), date = dates[i];
+    xh.setAttribute("x1", px); xh.setAttribute("x2", px); xh.setAttribute("visibility", "visible");
+    let rows = "", topY = H;
+    shown.forEach((sr, k) => {
+      const p = at(sr, date), dot = svg.querySelector(`.dot[data-i="${k}"]`);
+      if (!p) { dot.setAttribute("visibility", "hidden"); return; }
+      const y = Y(p.price); topY = Math.min(topY, y);
+      dot.setAttribute("cx", px); dot.setAttribute("cy", y); dot.setAttribute("visibility", "visible");
+      rows += `<div style="display:flex;align-items:center;gap:6px"><i style="width:8px;height:8px;border-radius:2px;background:${sr.color}"></i>${sr.abbr}<b style="margin-left:auto;padding-left:14px">${money(p.price)}</b></div>`;
+    });
+    tip.innerHTML = `<div class="muted">${fmtDate(date)}</div>${rows}`;
+    tip.style.display = "block";
+    const tw = tip.offsetWidth;
+    tip.style.left = (px + 14 + tw > W ? px - tw - 14 : px + 14) + "px";
+    tip.style.top = Math.max(topY - 30, 0) + "px";
+  });
+  svg.addEventListener("mouseleave", () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); svg.querySelectorAll(".dot").forEach(d => d.setAttribute("visibility", "hidden")); });
+}
+function condLegend(list) {
+  const mine = COND_FULL[conditionOf(byRow.get(selected)) || ""];
+  return `<div class="clegend">${list.map(sr => `<button type="button" data-cond="${sr.full}" class="${hiddenConds.has(sr.full) ? "off" : ""}" title="${sr.full}: click to ${hiddenConds.has(sr.full) ? "show" : "hide"}">
+    <i style="background:${sr.color}"></i>${sr.abbr}${sr.full === mine ? " · yours" : ""}<b>${money(sr.pts.at(-1)?.price)}</b></button>`).join("")}</div>`;
+}
+
 // ---------- card detail ----------
-let cdRange = "3M";
+let cdRange = "3M", cdMode = "price";
 function rangeLabel(r) { return r === "All" ? "all time" : "past " + {"1M": "month", "3M": "3 months", "6M": "6 months", "1Y": "year"}[r]; }
 function renderCard(c, fromEl) {
   const main = document.getElementById("main");
   const all = series(c), days = RANGES.find(r => r[0] === cdRange)[1];
+  const tiers = tierSeries(c), byCond = cdMode === "cond" && tiers.length > 0;
+  const tiersInRange = tiers.map(s => ({...s, pts: since(s.pts, days)})).filter(s => s.pts.length);
   let pts = since(all, days);
   if (pts.length < 2 && all.length >= 2) pts = all.slice(-Math.max(2, pts.length + 1));
   const chg = change(pts), d = dir(chg);
   const j = c.justtcg, st = j?.stats || {}, td = c.tcgdex;
   const tierMax = Math.max(...TIERS.map(([f]) => c.tiers?.[f] || 0));
   const ladder = c.tiers ? `<div class="ladder">${TIERS.map(([f, a]) => { const v = c.tiers[f];
-      return `<div class="lr${f === c.condition ? " main" : ""}"><span class="lbl" title="${f}">${a}</span><span class="track"><span style="width:${v ? Math.max(3, v / tierMax * 100) : 0}%"></span></span><span class="val">${money(v)}</span></div>`; }).join("")}</div>
-      <p class="note">Highlighted: ${esc(c.condition)}, the condition used for the chart and totals.</p>`
+      return `<div class="lr${f === c.condition ? " main" : ""}${a === conditionOf(c) ? " mine" : ""}"><span class="lbl" title="${f}">${a}</span><span class="track"><span style="width:${v ? Math.max(3, v / tierMax * 100) : 0}%"></span></span><span class="val">${money(v)}</span></div>`; }).join("")}</div>
+      <p class="note">Highlighted: ${esc(c.condition)}, the condition used for the chart and set totals.${conditionOf(c) ? ` Outlined: your copy (${conditionOf(c)}).` : ""}</p>`
     : c.source === "PriceCharting" ? `<div class="kpi"><div class="v">${money(c.price)}</div><div class="n">Ungraded, any condition (PriceCharting)</div></div>` : `<div class="muted">No condition prices for this card.</div>`;
   const pc = v => v == null ? null : v / 100;
   const stat = (k, v, cls = "") => v == null ? "" : `<dt>${k}</dt><dd class="${cls}">${v}</dd>`;
@@ -637,8 +862,10 @@ function renderCard(c, fromEl) {
         <div class="bigprice">${money(c.price)}</div>
         <div class="delta ${d}">${chg == null ? '<span class="per" style="margin:0">No price history</span>' : `${arrow(chg)} ${money(Math.abs(pts.at(-1).price - pts[0].price))} (${pctText(chg)})<span class="per">${rangeLabel(cdRange)}</span>`}</div>
         <div class="chart" id="cdChart"></div>
-        <div class="ranges" style="--rc:var(--${d});--rcs:var(--${d}-soft, var(--hover))">${RANGES.map(([k]) => `<button data-r="${k}" class="${k === cdRange ? "on" : ""}">${k}</button>`).join("")}</div>
-        <div class="srcline">${srcNote}</div>
+        ${byCond ? `<div id="cdLegend">${condLegend(tiersInRange)}</div>` : ""}
+        <div class="ranges" style="--rc:var(--${byCond ? "accent" : d});--rcs:var(--${byCond ? "up" : d}-soft, var(--hover))">${RANGES.map(([k]) => `<button data-r="${k}" class="${k === cdRange ? "on" : ""}">${k}</button>`).join("")}
+          ${tiers.length ? `<div class="seg"><button data-m="price" class="${byCond ? "" : "on"}">Price</button><button data-m="cond" class="${byCond ? "on" : ""}">By condition</button></div>` : ""}</div>
+        <div class="srcline">${byCond ? "TCGplayer market price for each condition of “" + esc(c.printing) + "” · weekly, then daily. Click a condition to hide or show it." : srcNote}</div>
       </div>
     </div>
     <div class="grid g3 fadein">
@@ -647,22 +874,45 @@ function renderCard(c, fromEl) {
       <div class="panel"><h3>Your copy</h3>
         <div class="own"><label class="toggle${isOwned(c) ? " on" : ""}"><input type="checkbox" id="have" ${isOwned(c) ? "checked" : ""}> I have this</label>
           <select id="status" aria-label="Order status">${STATUSES.map(s => `<option value="${s}"${s === statusOf(c) ? " selected" : ""}>${s || "Not ordered"}</option>`).join("")}</select></div>
-        ${c.note ? `<p class="note">Checklist note: ${esc(c.note)}</p>` : ""}
-        ${syncMode === "excel" ? "" : `<p class="note">Changes here are saved in this browser only. Open the dashboard on your PC with “Open dashboard.bat” to save them to your checklist.</p>`}
+        <div class="condpick" role="radiogroup" aria-label="Condition of your copy"><span class="muted">Condition</span>
+          ${Object.entries(COND_FULL).map(([a, f]) => `<button type="button" role="radio" aria-checked="${a === conditionOf(c)}" data-cond="${a}" title="${f}${a === conditionOf(c) ? " (click again to clear)" : ""}" class="${a === conditionOf(c) ? "on" : ""}">${a}</button>`).join("")}</div>
+        ${conditionOf(c) && c.tiers?.[COND_FULL[conditionOf(c)]] != null ? `<p class="note">Your ${conditionOf(c)} copy is worth about <b>${money(copyValue(c))}</b>${isOwned(c) ? ", and that's what counts toward My cards" : ""}.</p>` : ""}
+        ${c.note ? `<p class="note">Note: ${esc(c.note)}</p>` : ""}
+        <p class="note">${getToken() ? "Changes save to collection.csv on GitHub." : `<a href="#" id="connLink">Connect GitHub</a> to save changes from this browser.`}</p>
         <div class="links">${links}</div></div>
     </div>
     ${mkts ? `<div class="grid fadein"><div class="panel"><h3>Other markets</h3>${mkts}</div></div>` : ""}
   </div>`;
 
-  if (c.price != null && all.length >= 2) chart(document.getElementById("cdChart"), pts, {height: 260, label: "Price"});
+  if (byCond) {
+    multiChart(document.getElementById("cdChart"), tiersInRange, {height: 260});
+    document.getElementById("cdLegend").addEventListener("click", e => {
+      const b = e.target.closest("button[data-cond]"); if (!b) return;
+      hiddenConds.has(b.dataset.cond) ? hiddenConds.delete(b.dataset.cond) : hiddenConds.add(b.dataset.cond);
+      if (hiddenConds.size >= tiersInRange.length) hiddenConds.delete(b.dataset.cond);  // keep at least one line
+      document.getElementById("cdLegend").innerHTML = condLegend(tiersInRange);
+      multiChart(document.getElementById("cdChart"), tiersInRange, {height: 260});
+    });
+  }
+  else if (c.price != null && all.length >= 2) chart(document.getElementById("cdChart"), pts, {height: 260, label: "Price"});
   else document.getElementById("cdChart").innerHTML = `<div class="empty">This card isn't on TCGplayer or PriceCharting. Check <a href="${esc(c.ebaySoldUrl)}" target="_blank" rel="noopener">eBay sold listings</a> for recent sales.</div>`;
   if (td?.historyTcgplayer?.length > 1) chart(document.getElementById("tdTcg"), td.historyTcgplayer, {height: 150, label: "TCGplayer market", baseline: false});
   if (td?.historyCardmarket?.length > 1) chart(document.getElementById("tdCm"), td.historyCardmarket, {height: 150, fmt: euro, label: "Cardmarket trend", baseline: false});
 
-  main.querySelector(".hero .ranges").addEventListener("click", e => { const b = e.target.closest("button[data-r]"); if (b) { cdRange = b.dataset.r; renderCard(c); } });
+  main.querySelector(".hero .ranges").addEventListener("click", e => {
+    const b = e.target.closest("button[data-r], button[data-m]"); if (!b) return;
+    if (b.dataset.r) cdRange = b.dataset.r; else cdMode = b.dataset.m;
+    renderCard(c);
+  });
   document.getElementById("back").onclick = closeCard;
   document.getElementById("have").onchange = async e => { e.target.disabled = true; await setState(c, {owned: e.target.checked}); refreshAfterEdit(c); };
   document.getElementById("status").onchange = async e => { e.target.disabled = true; await setState(c, {status: e.target.value}); refreshAfterEdit(c); };
+  document.querySelectorAll(".condpick button").forEach(b => b.onclick = async () => {
+    const v = b.dataset.cond === conditionOf(c) ? "" : b.dataset.cond;
+    document.querySelectorAll(".condpick button").forEach(x => x.disabled = true);
+    await setState(c, {condition: v}); refreshAfterEdit(c);
+  });
+  const cl = document.getElementById("connLink"); if (cl) cl.onclick = e => { e.preventDefault(); openConnect(); };
 
   if (fromEl) explode(fromEl, document.getElementById("bigart"));
 }
@@ -730,9 +980,9 @@ function start() {
   const m = location.hash.match(/^#card-(\d+)$/);
   if (m && byRow.has(+m[1])) openCard(+m[1]); else renderOverview();
 }
-showModeBanner();
+showSync();
 start();
-loadSpreadsheetState().then(start);
+loadMarks().then(start);
 let resizeTimer;
 window.addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => selected != null ? renderCard(byRow.get(selected)) : renderOverview(), 150); });
 </script>

@@ -1,9 +1,9 @@
-"""Fetch TCGplayer price history for every card in the Bulbasaur checklist,
+"""Fetch TCGplayer price history for every card in collection.csv,
 fill gaps from PriceCharting (cards listed in pricecharting_links.csv),
 and build dashboard.html.
 
 Run:  python fetch_prices.py
-The checklist is only read, never modified.
+collection.csv is only read, never modified.
 """
 import csv
 import datetime as dt
@@ -15,12 +15,10 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-import openpyxl
-
 import justtcg_snapshot
+from collection import read_collection
 import tcgdex_snapshot
 
-CHECKLIST = Path(r"G:\My Drive\07. Pokemon\Bulbasaur Checklist.xlsx")
 HERE = Path(__file__).parent
 DATA = HERE / "data"
 RAW = DATA / "raw"
@@ -35,66 +33,9 @@ USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
 CONDITIONS = ["Near Mint", "Lightly Played", "Moderately Played", "Heavily Played", "Damaged"]
 
 
-def cell_text(value):
-    """Return the visible text of a cell, unwrapping =HYPERLINK(url, text)."""
-    if isinstance(value, str) and value.startswith("=HYPERLINK("):
-        m = re.match(r'=HYPERLINK\("([^"]*)"\s*,\s*"([^"]*)"\)', value)
-        return (m.group(2), m.group(1)) if m else (value, None)
-    return (value, None)
-
-
-def ebay_search_url(card, sold=False):
-    """Plain eBay search for this card (the checklist's own links carry affiliate tracking that can redirect to eBay's homepage)."""
-    words = [card["name"], card["number"], card["set"]]
-    if card["variant"] and card["variant"] not in ("Standard", "Normal", card["set"]):
-        words.append(card["variant"])
-    if card["language"] and card["language"] != "English":
-        words.append(card["language"])
-    params = {"_nkw": " ".join(str(w) for w in words) + " pokemon card", "_sacat": "0"}
-    if sold:
-        params.update({"LH_Sold": "1", "LH_Complete": "1"})
-    return "https://www.ebay.com/sch/i.html?" + urllib.parse.urlencode(params)
-
-
 def read_checklist():
-    wb = openpyxl.load_workbook(CHECKLIST, read_only=True)
-    try:
-        rows = list(wb.active.iter_rows(min_row=2, max_col=13, values_only=True))
-    finally:
-        wb.close()  # read-only mode keeps the file open otherwise, which blocks saving changes to it on Windows
-    cards = []
-    seen = {}
-    for row_num, r in enumerate(rows, start=2):
-        if not any(c is not None for c in r):
-            continue
-        name, name_link = cell_text(r[3])
-        tcg_id = None
-        if name_link:
-            m = re.search(r"product%2F(\d+)", name_link)
-            tcg_id = m.group(1) if m else None
-        number = str(r[2]) if r[2] is not None else ""
-        # Identical checklist rows (e.g. two e-Starter 001/029) are told apart by copy 1, 2...
-        base = (number, r[4], r[5], r[6])
-        seen[base] = seen.get(base, 0) + 1
-        cards.append({
-            "row": row_num,
-            "owned": r[0] is True,
-            "enRoute": isinstance(r[10], str) and "en route" in r[10].lower(),
-            "note": str(r[10]) if r[10] is not None else None,
-            "number": number,
-            "name": name,
-            "set": r[4],
-            "variant": r[5],
-            "language": r[6],
-            "copy": seen[base],
-            "key": "|".join(str(v) for v in (*base, seen[base])),
-            "tcgId": tcg_id,
-            "tcgUrl": f"https://www.tcgplayer.com/product/{tcg_id}" if tcg_id else None,
-        })
-    for c in cards:
-        c["ebayUrl"] = ebay_search_url(c)
-        c["ebaySoldUrl"] = ebay_search_url(c, sold=True)
-    return cards
+    """Every card in collection.csv (kept under this name for the other scripts)."""
+    return read_collection()
 
 
 def fetch_history(tcg_id, today):
@@ -156,6 +97,19 @@ def condition_tiers(history, printing):
         if prices:
             tiers[r["condition"]] = prices[-1]
     return tiers
+
+
+def tier_history(history, printing):
+    """Weekly market price for every condition of one printing, e.g. {"Near Mint": [{"date", "price"}, ...], ...}."""
+    out = {}
+    for r in history.get("result", []):
+        if r["variant"] != printing:
+            continue
+        points = [{"date": b["bucketStartDate"], "price": float(b["marketPrice"])}
+                  for b in sorted(r["buckets"], key=lambda b: b["bucketStartDate"]) if float(b["marketPrice"]) > 0]
+        if points:
+            out[r["condition"]] = points
+    return out
 
 
 def summarize(series):
@@ -264,7 +218,7 @@ def main():
     today = dt.date.today().isoformat()
     cards = read_checklist()
     ids = sorted({c["tcgId"] for c in cards if c["tcgId"]})
-    print(f"{len(cards)} cards in checklist, {len(ids)} TCGplayer products to fetch")
+    print(f"{len(cards)} cards in collection.csv, {len(ids)} TCGplayer products to fetch")
 
     histories = {}
     for i, tcg_id in enumerate(ids, 1):
@@ -282,6 +236,7 @@ def main():
         c["source"] = "TCGplayer" if summary else None
         if summary:
             c["tiers"] = condition_tiers(h, summary["printing"])
+            c["tierHistory"] = tier_history(h, summary["printing"])
 
     pc_links = read_pc_links(cards)
     todo = [c for c in cards if c["price"] is None and c["row"] in pc_links]
